@@ -112,6 +112,17 @@ export function MinuteDetailModal({ item, onClose, onTagClick }: MinuteDetailMod
 
         {/* Scrollable content */}
         <div className="flex-1 overflow-y-auto thin-scroll px-5 sm:px-7 py-5 space-y-6 text-sm sm:text-base">
+          {/* High schooler plain explanation */}
+          <section className="rounded-lg bg-[var(--color-asagi-light)]/75 border border-[#b9dcd7] p-4 space-y-1.5">
+            <h3 className="flex items-center gap-1.5 text-sm font-bold text-[#0c5c55] font-sans m-0">
+              <GraduationCap className="w-4 h-4" aria-hidden="true" />
+              高校生でも分かるやさしい解説
+            </h3>
+            <p className="text-sm text-[var(--color-ink)] leading-relaxed m-0">
+              {item.plain_explanation}
+            </p>
+          </section>
+
           {/* 3-line summary */}
           <section className="rounded-lg bg-[var(--color-ai-light)]/70 border border-[#c8d7e6] p-4 space-y-2">
             <h3 className="text-xs font-bold tracking-wider text-[var(--color-ai)] font-sans m-0">
@@ -122,17 +133,6 @@ export function MinuteDetailModal({ item, onClose, onTagClick }: MinuteDetailMod
                 <li key={idx}>{line}</li>
               ))}
             </ol>
-          </section>
-
-          {/* High schooler plain explanation */}
-          <section className="rounded-lg bg-[var(--color-asagi-light)]/75 border border-[#b9dcd7] p-4 space-y-1.5">
-            <h3 className="flex items-center gap-1.5 text-sm font-bold text-[#0c5c55] font-sans m-0">
-              <GraduationCap className="w-4 h-4" aria-hidden="true" />
-              高校生でも分かるやさしい解説
-            </h3>
-            <p className="text-sm text-[var(--color-ink)] leading-relaxed m-0">
-              {item.plain_explanation}
-            </p>
           </section>
 
           {/* Issue & Response */}
