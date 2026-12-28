@@ -95,6 +95,7 @@ export function MinutesPage() {
       if (tokens.length > 0) {
         const haystack = [
           item.title,
+          item.plain_title,
           item.meeting_name,
           item.session_label,
           item.summary_3lines.join(' '),

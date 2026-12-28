@@ -42,5 +42,5 @@
 ## 品質・中立性ルール（必須）
 
 - 質問した議員名（会派）・答弁した市側の役職を事実として明記し、論評・批判・推奨は書かない
-- すべての `items` に実在の公式議事録URL（`https://`）と `plain_explanation`（高校生向け解説）・`glossary`・`department`・`related_plan`・`timeline` を設定する
+- すべての `items` に実在の公式議事録URL（`https://`）と `plain_title`（高校生向けのやさしい件名）・`plain_explanation`（高校生向け解説）・`glossary`・`department`・`related_plan`・`timeline` を設定する
 - 生データJSON・ダウンロードPDFは `.gitignore` で除外し、Gitにはコミットしない
