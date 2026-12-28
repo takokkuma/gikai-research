@@ -1,0 +1,10 @@
+node_modules/
+dist/
+raw_data/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+.env
+.env.*

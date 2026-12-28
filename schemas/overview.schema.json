@@ -1,0 +1,305 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MunicipalityOverview",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "overview", "finance", "recent_topics"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "prefecture", "name", "last_updated", "data_as_of", "sources", "disclaimer"],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "prefecture": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "last_updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "data_as_of": { "type": "string", "minLength": 1 },
+        "disclaimer": { "type": "string", "minLength": 10 },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "url"],
+            "properties": {
+              "title": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "pattern": "^https://" },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "overview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "highlights", "population_trend", "demographics_context", "city_profile"],
+      "properties": {
+        "summary": { "type": "string", "minLength": 20 },
+        "highlights": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "value", "unit", "note"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "value": { "type": "string", "minLength": 1 },
+              "unit": { "type": "string" },
+              "note": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "population_trend": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["year", "population", "households", "aging_rate"],
+            "properties": {
+              "year": { "type": "string", "minLength": 1 },
+              "population": { "type": "integer", "minimum": 1 },
+              "households": { "type": ["integer", "null"], "minimum": 1 },
+              "aging_rate": { "type": ["number", "null"], "minimum": 0, "maximum": 100 }
+            }
+          }
+        },
+        "demographics_context": { "type": "string", "minLength": 20 },
+        "city_profile": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mayor",
+            "mayor_term",
+            "council_seats",
+            "council_factions",
+            "comprehensive_plan",
+            "geography_and_character"
+          ],
+          "properties": {
+            "mayor": { "type": "string", "minLength": 1 },
+            "mayor_term": { "type": "string", "minLength": 1 },
+            "council_seats": { "type": "integer", "minimum": 1 },
+            "council_factions": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["name", "seats"],
+                "properties": {
+                  "name": { "type": "string", "minLength": 1 },
+                  "seats": { "type": "integer", "minimum": 1 }
+                }
+              }
+            },
+            "comprehensive_plan": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title", "period", "vision", "pillars"],
+              "properties": {
+                "title": { "type": "string", "minLength": 1 },
+                "period": { "type": "string", "minLength": 1 },
+                "vision": { "type": "string", "minLength": 1 },
+                "pillars": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "type": "string", "minLength": 1 }
+                }
+              }
+            },
+            "geography_and_character": { "type": "string", "minLength": 20 }
+          }
+        }
+      }
+    },
+    "finance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "budget_year",
+        "settlement_year",
+        "headline_summary",
+        "general_account",
+        "trends",
+        "indicators",
+        "furusato_tax",
+        "comparison_note"
+      ],
+      "properties": {
+        "budget_year": { "type": "string", "minLength": 1 },
+        "settlement_year": { "type": "string", "minLength": 1 },
+        "headline_summary": { "type": "string", "minLength": 20 },
+        "general_account": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "budget_total_oku",
+            "settlement_revenue_oku",
+            "settlement_expenditure_oku",
+            "per_capita_expenditure_yen",
+            "per_capita_tax_yen",
+            "revenue_breakdown",
+            "expenditure_by_purpose",
+            "expenditure_by_nature"
+          ],
+          "properties": {
+            "budget_total_oku": { "type": "number", "minimum": 0 },
+            "settlement_revenue_oku": { "type": "number", "minimum": 0 },
+            "settlement_expenditure_oku": { "type": "number", "minimum": 0 },
+            "per_capita_expenditure_yen": { "type": "integer", "minimum": 0 },
+            "per_capita_tax_yen": { "type": "integer", "minimum": 0 },
+            "revenue_breakdown": {
+              "type": "array",
+              "minItems": 3,
+              "items": { "$ref": "#/$defs/breakdownItem" }
+            },
+            "expenditure_by_purpose": {
+              "type": "array",
+              "minItems": 3,
+              "items": { "$ref": "#/$defs/breakdownItem" }
+            },
+            "expenditure_by_nature": {
+              "type": "array",
+              "minItems": 3,
+              "items": { "$ref": "#/$defs/breakdownItem" }
+            }
+          }
+        },
+        "trends": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["fiscal_year", "revenue_oku", "expenditure_oku", "fund_balance_oku", "debt_balance_oku"],
+            "properties": {
+              "fiscal_year": { "type": "string", "minLength": 1 },
+              "revenue_oku": { "type": ["number", "null"], "minimum": 0 },
+              "expenditure_oku": { "type": ["number", "null"], "minimum": 0 },
+              "fund_balance_oku": { "type": ["number", "null"], "minimum": 0 },
+              "debt_balance_oku": { "type": ["number", "null"], "minimum": 0 }
+            }
+          }
+        },
+        "indicators": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "key",
+              "name",
+              "value",
+              "unit",
+              "prefecture_avg",
+              "benchmark_label",
+              "status",
+              "household_analogy",
+              "plain_explanation"
+            ],
+            "properties": {
+              "key": { "type": "string", "minLength": 1 },
+              "name": { "type": "string", "minLength": 1 },
+              "value": { "type": "number" },
+              "unit": { "type": "string" },
+              "prefecture_avg": { "type": ["number", "null"] },
+              "benchmark_label": { "type": "string", "minLength": 1 },
+              "status": { "type": "string", "enum": ["good", "watch", "alert"] },
+              "household_analogy": { "type": "string", "minLength": 10 },
+              "plain_explanation": { "type": "string", "minLength": 10 }
+            }
+          }
+        },
+        "furusato_tax": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["summary", "fiscal_year", "outflow_oku", "inflow_oku", "source_url"],
+          "properties": {
+            "summary": { "type": "string", "minLength": 10 },
+            "fiscal_year": { "type": "string", "minLength": 1 },
+            "outflow_oku": { "type": ["number", "null"] },
+            "inflow_oku": { "type": ["number", "null"] },
+            "source_url": { "type": "string", "pattern": "^https://" }
+          }
+        },
+        "comparison_note": { "type": "string", "minLength": 10 }
+      }
+    },
+    "recent_topics": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "category",
+          "badge",
+          "summary",
+          "background",
+          "impact_on_citizens",
+          "budget_or_schedule",
+          "related_department",
+          "related_minutes_filter",
+          "source_url",
+          "source_title"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "category": {
+            "type": "string",
+            "enum": [
+              "community",
+              "education",
+              "childcare",
+              "welfare",
+              "urban",
+              "environment",
+              "finance",
+              "economy"
+            ]
+          },
+          "badge": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 10 },
+          "background": { "type": "string", "minLength": 10 },
+          "impact_on_citizens": { "type": "string", "minLength": 10 },
+          "budget_or_schedule": { "type": "string", "minLength": 1 },
+          "related_department": { "type": "string", "minLength": 1 },
+          "related_minutes_filter": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "category": { "type": "string" },
+              "q": { "type": "string" }
+            }
+          },
+          "source_url": { "type": "string", "pattern": "^https://" },
+          "source_title": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "breakdownItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "amount_oku", "share_pct", "note"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "amount_oku": { "type": "number", "minimum": 0 },
+        "share_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

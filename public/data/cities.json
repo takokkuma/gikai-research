@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-28",
+  "cities": [
+    {
+      "slug": "asaka",
+      "prefecture": "埼玉県",
+      "name": "朝霞市",
+      "kana": "あさかし",
+      "tagline": "都心隣接で人口増加率が県内トップクラス。子育て・教育支援、地域コミュニティの担い手確保、福祉と財政のバランスが議論の焦点です。",
+      "population": 147150,
+      "aging_rate": 19.9,
+      "fiscal_year_label": "令和7年度決算／令和8年度当初予算",
+      "minutes_period": "令和7年12月〜令和8年9月（直近4定例会）",
+      "minutes_count": 119,
+      "last_updated": "2026-12-28",
+      "official_hp_url": "https://www.city.asaka.lg.jp/",
+      "official_minutes_url": "https://ssp.kaigiroku.net/tenant/asaka/SpTop.html"
+    }
+  ]
+}

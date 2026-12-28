@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "slug": "asaka",
+    "prefecture": "埼玉県",
+    "name": "朝霞市",
+    "last_updated": "2026-12-28",
+    "data_as_of": "人口：令和8年12月1日現在／財政：令和7年度決算・令和8年度当初予算",
+    "disclaimer": "当ページは朝霞市公式ホームページ・広報あさか・決算カード・朝霞市議会議事録をもとにAI支援を活用して作成した非公式の市民向け要約です。正確な数値や発言原文は公式資料・公式議事録をご確認ください。",
+    "sources": [
+      {
+        "title": "朝霞市の財政（令和7年度版・令和6年度決算）",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/106505.pdf",
+        "note": "R2〜R6年度決算推移、県内市平均比較、基金・市債推移"
+      },
+      {
+        "title": "令和7年度（2025年度）一般会計決算概要（広報あさか2026年10月号）",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/112719.pdf",
+        "note": "R7一般会計歳入・歳出、財政指標、市債・財政調整基金残高"
+      },
+      {
+        "title": "令和7年度決算カード（普通会計）",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/111988.pdf",
+        "note": "性質別歳出内訳、面積、人口密度、国勢調査基礎値"
+      },
+      {
+        "title": "令和8年度（2026年度）一般会計予算概要（広報あさか2026年5月号）",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/112019.pdf",
+        "note": "R8当初予算総額 562億9,723万6千円"
+      },
+      {
+        "title": "ふるさと納税で市の税収が減っています！！（朝霞市公式）",
+        "url": "https://www.city.asaka.lg.jp/soshiki/7/gnsuwske.html",
+        "note": "R7年度ふるさと納税の受入額・市民税控除額"
+      },
+      {
+        "title": "令和8年度施政方針（朝霞市公式）",
+        "url": "https://www.city.asaka.lg.jp/soshiki/2/shiseihoushin08.html",
+        "note": "重点施策、第6次総合計画初年度の主要事業"
+      },
+      {
+        "title": "第6次朝霞市総合計画（朝霞市公式）",
+        "url": "https://www.city.asaka.lg.jp/soshiki/2/6jisougoukeikaku.html",
+        "note": "令和8〜17年度の10年計画・将来像"
+      },
+      {
+        "title": "朝霞市 人口統計（令和8年度・令和7年度）",
+        "url": "https://www.city.asaka.lg.jp/life/4/30/240/",
+        "note": "住民基本台帳の人口・世帯・年齢別人口"
+      },
+      {
+        "title": "令和7年国勢調査 人口等基本集計結果（確報値）— 埼玉県",
+        "url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026092901.html",
+        "note": "埼玉県全体の高齢化率（27.7%）、朝霞市の県内人口増加率順位"
+      },
+      {
+        "title": "朝霞市議会 委員会・会派名簿",
+        "url": "https://www.city.asaka.lg.jp/site/shigikai/iinkaimeibo2023.html",
+        "note": "令和7年12月18日現在の会派・所属委員会"
+      }
+    ]
+  },
+  "overview": {
+    "summary": "朝霞市は東京都心に隣接する人口約14.7万人の都市で、令和7年国勢調査では埼玉県内で最も高い人口増加率を記録しました。高齢化率は約19.9%と埼玉県平均（27.7%）より低い水準を保つ一方、高齢者世帯や福祉・子育て関連の需要が増え続けており、限られた財源と地域の担い手をどう維持・連携させるかが市政の重要なテーマになっています。",
+    "highlights": [
+      {
+        "label": "総人口（住民基本台帳）",
+        "value": "147,150",
+        "unit": "人",
+        "note": "令和8年12月1日現在・73,053世帯（増加傾向が継続）"
+      },
+      {
+        "label": "高齢化率（65歳以上）",
+        "value": "19.9",
+        "unit": "%",
+        "note": "令和8年10月1日現在（29,194人）。埼玉県平均27.7%より約7.8pt低い"
+      },
+      {
+        "label": "一般会計 当初予算",
+        "value": "563.0",
+        "unit": "億円",
+        "note": "令和8年度（562億9,723万6千円・前年度補正後比+8.1%）"
+      },
+      {
+        "label": "財政力指数",
+        "value": "0.982",
+        "unit": "",
+        "note": "令和7年度決算。自力で財源を賄う力は県内40市中上位（4位・R6時点）"
+      }
+    ],
+    "population_trend": [
+      {
+        "year": "R4.4",
+        "population": 143926,
+        "households": null,
+        "aging_rate": 19.5
+      },
+      {
+        "year": "R5.4",
+        "population": 144287,
+        "households": null,
+        "aging_rate": 19.5
+      },
+      {
+        "year": "R6.4",
+        "population": 145531,
+        "households": null,
+        "aging_rate": 19.6
+      },
+      {
+        "year": "R7.4",
+        "population": 145984,
+        "households": 71426,
+        "aging_rate": 19.7
+      },
+      {
+        "year": "R8.4",
+        "population": 146608,
+        "households": 72392,
+        "aging_rate": 19.8
+      },
+      {
+        "year": "R8.10",
+        "population": 147038,
+        "households": null,
+        "aging_rate": 19.9
+      }
+    ],
+    "demographics_context": "令和8年10月1日時点の年齢3区分は、年少人口（0〜14歳）18,279人（12.4%）、生産年齢人口（15〜64歳）99,565人（67.7%）、老年人口（65歳以上）29,194人（19.9%）です。令和7年国勢調査（確報）では人口増加率が埼玉県内1位（+4.4%、増加数+6,150人で県内2位／決算カード掲載値147,109人）と若い世代やファミリー層の転入が続いています。一方で高齢者数も緩やかに増えており、地域コミュニティの担い手確保や小中学校の教室・施設更新への対応が同時に求められています。",
+    "city_profile": {
+      "mayor": "松下 昌代",
+      "mayor_term": "令和7年3月就任（任期満了：令和11年3月）",
+      "council_seats": 23,
+      "council_factions": [
+        { "name": "進政会", "seats": 6 },
+        { "name": "あさか未来", "seats": 5 },
+        { "name": "公明党", "seats": 5 },
+        { "name": "無所属", "seats": 5 },
+        { "name": "立憲・歩みの会", "seats": 2 }
+      ],
+      "comprehensive_plan": {
+        "title": "第6次朝霞市総合計画",
+        "period": "令和8年度（2026年度）〜令和17年度（2035年度）",
+        "vision": "だれもが誇れる 暮らしつづけたいまち 朝霞",
+        "pillars": [
+          "安全に、安心して暮らせるまち（防災・福祉・子育て・防犯）",
+          "自分らしく学び育ち、心地よく暮らせるまち（学校教育・生涯学習・文化・スポーツ）",
+          "快適に暮らせる、にぎわいのあるまち（都市基盤・交通・環境・産業）",
+          "令和8年度重点施策：子育て・教育支援／福祉の充実／都市基盤の整備／デジタル化の推進"
+        ]
+      },
+      "geography_and_character": "面積は18.34km²、人口密度は8,021人/km²（令和7年国勢調査）とコンパクトな市街地が広がります。東武東上線（朝霞駅・朝霞台駅）やJR武蔵野線（北朝霞駅）を有し、都心への交通利便性と黒目川・新河岸川などの水辺・緑地が共存するベッドタウンです。"
+    }
+  },
+  "finance": {
+    "budget_year": "令和8年度（2026年度）",
+    "settlement_year": "令和7年度（2025年度）",
+    "headline_summary": "朝霞市の令和7年度一般会計決算は、歳入572.4億円・歳出555.4億円で黒字を確保し、市税が歳入の約45%を支える「自力度の高い財政体質」です。一方で歳出の55%以上を福祉・子育てなどの民生費が占め、毎年の固定的な支出の割合（経常収支比率）は95.2%と高水準が続いています。新しい事業や施設修繕に自由に使えるお金には限りがあるため、既存事業の見直しや国・県補助金の活用が重要になっています。",
+    "general_account": {
+      "budget_total_oku": 563.0,
+      "settlement_revenue_oku": 572.4,
+      "settlement_expenditure_oku": 555.4,
+      "per_capita_expenditure_yen": 378866,
+      "per_capita_tax_yen": 176755,
+      "revenue_breakdown": [
+        { "label": "市税", "amount_oku": 259.1, "share_pct": 45.3, "note": "市民税・固定資産税など市の主な自主財源" },
+        { "label": "国庫支出金", "amount_oku": 131.4, "share_pct": 23.0, "note": "特定の事業に対する国からの補助金・負担金" },
+        { "label": "県支出金", "amount_oku": 41.9, "share_pct": 7.3, "note": "特定の事業に対する埼玉県からの補助金・負担金" },
+        { "label": "地方消費税交付金", "amount_oku": 35.8, "share_pct": 6.3, "note": "消費税の一部から配分される収入" },
+        { "label": "その他", "amount_oku": 31.5, "share_pct": 5.4, "note": "使用料・手数料、分担金・負担金、各種交付金など" },
+        { "label": "諸収入", "amount_oku": 20.3, "share_pct": 3.5, "note": "他区分に入らない雑入・預金利子・貸付金元利収入など" },
+        { "label": "繰越金", "amount_oku": 18.8, "share_pct": 3.3, "note": "前年度決算の余剰分から持ち越したお金" },
+        { "label": "市債", "amount_oku": 16.2, "share_pct": 2.8, "note": "学校や道路など長く使う施設整備のための借入" },
+        { "label": "繰入金", "amount_oku": 9.1, "share_pct": 1.6, "note": "基金（貯金）の取り崩し等による収入" },
+        { "label": "地方交付税", "amount_oku": 8.4, "share_pct": 1.5, "note": "自治体間の財源格差を調整する国からの交付金" }
+      ],
+      "expenditure_by_purpose": [
+        { "label": "民生費", "amount_oku": 306.2, "share_pct": 55.1, "note": "福祉・障がい支援・高齢者・保育・児童手当など" },
+        { "label": "総務費", "amount_oku": 71.0, "share_pct": 12.8, "note": "庁舎管理・徴税・戸籍・選挙・DX・自治会支援など" },
+        { "label": "教育費", "amount_oku": 47.8, "share_pct": 8.6, "note": "小中学校の運営・改修、図書館・公民館・生涯学習など" },
+        { "label": "衛生費", "amount_oku": 42.6, "share_pct": 7.7, "note": "ごみ処理・リサイクル・予防接種・健康増進など" },
+        { "label": "土木費", "amount_oku": 36.5, "share_pct": 6.6, "note": "道路・橋りょう・公園・駅周辺整備・都市計画など" },
+        { "label": "公債費", "amount_oku": 28.4, "share_pct": 5.1, "note": "市債（借金）の元金・利子の返済" },
+        { "label": "その他", "amount_oku": 22.8, "share_pct": 4.1, "note": "消防費、商工費、議会費、農林水産業費、労働費等" }
+      ],
+      "expenditure_by_nature": [
+        { "label": "扶助費", "amount_oku": 200.8, "share_pct": 36.2, "note": "生活保護・児童手当・障がい福祉など法律に基づく給付" },
+        { "label": "物件費", "amount_oku": 91.6, "share_pct": 16.5, "note": "施設の光熱水費・業務委託料・備品購入費など" },
+        { "label": "人件費", "amount_oku": 83.7, "share_pct": 15.1, "note": "職員の給与・議員報酬・退職手当など" },
+        { "label": "補助費等", "amount_oku": 58.0, "share_pct": 10.4, "note": "一部事務組合負担金・各種団体への補助金など" },
+        { "label": "繰出金", "amount_oku": 45.9, "share_pct": 8.3, "note": "国保・介護・後期高齢者医療など特別会計への支出" },
+        { "label": "公債費", "amount_oku": 28.4, "share_pct": 5.1, "note": "過去の借入（市債）の返済費" },
+        { "label": "普通建設事業費", "amount_oku": 26.7, "share_pct": 4.8, "note": "学校改修・道路整備などの施設投資（普通会計決算カード値）" },
+        { "label": "積立金", "amount_oku": 15.5, "share_pct": 2.8, "note": "将来の備えとして基金へ積み立てるお金" },
+        { "label": "その他", "amount_oku": 4.5, "share_pct": 0.8, "note": "維持補修費・貸付金など" }
+      ]
+    },
+    "trends": [
+      { "fiscal_year": "R2", "revenue_oku": 623.4, "expenditure_oku": 613.3, "fund_balance_oku": 27.9, "debt_balance_oku": 267.1 },
+      { "fiscal_year": "R3", "revenue_oku": 536.8, "expenditure_oku": 507.4, "fund_balance_oku": 27.0, "debt_balance_oku": 260.4 },
+      { "fiscal_year": "R4", "revenue_oku": 538.4, "expenditure_oku": 510.1, "fund_balance_oku": 29.7, "debt_balance_oku": 245.6 },
+      { "fiscal_year": "R5", "revenue_oku": 549.4, "expenditure_oku": 527.9, "fund_balance_oku": 25.5, "debt_balance_oku": 236.8 },
+      { "fiscal_year": "R6", "revenue_oku": 574.2, "expenditure_oku": 555.5, "fund_balance_oku": 23.5, "debt_balance_oku": 242.6 },
+      { "fiscal_year": "R7", "revenue_oku": 572.4, "expenditure_oku": 555.4, "fund_balance_oku": 29.0, "debt_balance_oku": 231.8 }
+    ],
+    "indicators": [
+      {
+        "key": "fiscal_capability",
+        "name": "財政力指数",
+        "value": 0.982,
+        "unit": "",
+        "prefecture_avg": 0.815,
+        "benchmark_label": "埼玉県市平均（R6）",
+        "status": "good",
+        "household_analogy": "生活費の98%以上を「親からの仕送り」に頼らず、自分の給料（市税など）で賄えている状態です。",
+        "plain_explanation": "1.0に近い・超えるほど自力で財源を調達できる力が高いことを示します。朝霞市は県内40市中4位（R6）と上位ですが、1.0に近づくほど国からの普通交付税が減るため、景気や税収流出の影響を受けやすい面もあります。"
+      },
+      {
+        "key": "ordinary_balance",
+        "name": "経常収支比率",
+        "value": 95.2,
+        "unit": "%",
+        "prefecture_avg": 95.7,
+        "benchmark_label": "埼玉県市平均（R6）",
+        "status": "watch",
+        "household_analogy": "毎月の手取り収入のうち、家賃・光熱費・保険料など「必ず出ていく固定費」が95.2%を占め、貯蓄や新しい買い物の余裕が約5%しかないイメージです。",
+        "plain_explanation": "人件費・扶助費・公債費など毎年かかる支出が、毎年の安定収入に占める割合です。R6の97.6%からは2.4pt改善したものの依然95%を超えており、新規事業を増やすには既存事業の見直しが欠かせません。"
+      },
+      {
+        "key": "real_debt_service",
+        "name": "実質公債費比率",
+        "value": 5.1,
+        "unit": "%",
+        "prefecture_avg": 4.9,
+        "benchmark_label": "埼玉県市平均（R6）・早期健全化基準25.0%",
+        "status": "good",
+        "household_analogy": "年間の収入規模に対する「住宅ローンなどの年間返済額」が約5%で、国の警告ライン（25%）に対して十分に余裕がある状態です。",
+        "plain_explanation": "市債（借金）の返済負担の重さを測る健全化判断比率の一つです。18%を超えると借入に国の許可が必要になりますが、朝霞市は5.1%と健全な水準を維持しています。"
+      },
+      {
+        "key": "future_burden",
+        "name": "将来負担比率",
+        "value": 13.8,
+        "unit": "%",
+        "prefecture_avg": 8.3,
+        "benchmark_label": "埼玉県市平均（R6）・早期健全化基準350.0%",
+        "status": "good",
+        "household_analogy": "貯金などを差し引いた「将来のローン残高」が年収の約14%分にとどまっており、将来の家計への圧迫は小さい水準です。",
+        "plain_explanation": "市債残高や退職手当見込みなど、将来負担する可能性のある実質的な負債の割合です。早期健全化基準（350%）を大きく下回っており、中長期の借入計画は抑制されています。"
+      }
+    ],
+    "furusato_tax": {
+      "summary": "令和7年度は、朝霞市民が他自治体へふるさと納税をしたことによる市税の控除（流出額）が約8.25億円に上った一方、朝霞市への受入額は約519万円にとどまり、差引で約8.20億円の減収となりました。これは放課後児童クラブ運営の年間経費（約8.21億円）にほぼ匹敵する規模です。",
+      "fiscal_year": "令和7年度",
+      "outflow_oku": 8.25,
+      "inflow_oku": 0.05,
+      "source_url": "https://www.city.asaka.lg.jp/soshiki/7/gnsuwske.html"
+    },
+    "comparison_note": "令和7年度指標は「広報あさか 2026年10月号（令和7年度決算概要）」の値、埼玉県市平均は「朝霞市の財政（令和7年度版）」掲載の令和6年度県内市平均値です。性質別歳出は令和7年度決算カード（普通会計：554億9,794万3千円）に基づきます。基金残高の推移グラフは代表的な「財政調整基金」の値です。"
+  },
+  "recent_topics": [
+    {
+      "id": "asaka-topic-6th-plan",
+      "title": "第6次朝霞市総合計画がスタート（重点4分野を明確化）",
+      "category": "finance",
+      "badge": "令和8年度 始動",
+      "summary": "令和8〜17年度の10年計画が始まり、「だれもが誇れる 暮らしつづけたいまち 朝霞」を将来像に掲げ、子育て・教育支援、福祉の充実、都市基盤の整備、デジタル化の推進を重点施策としています。",
+      "background": "人口増が続く一方で、福祉需要の増大・公共施設の老朽化・物価高騰に対応した持続可能な市政運営が求められています。",
+      "impact_on_citizens": "令和8年度当初予算（563.0億円）の配分や、地域共生社会に向けた庁内組織見直し、生成AI活用による業務効率化など行政サービスの方向性の土台になります。",
+      "budget_or_schedule": "計画期間：令和8〜17年度（当初予算563.0億円）",
+      "related_department": "市長公室 政策企画課",
+      "related_minutes_filter": {
+        "category": "finance",
+        "q": "総合計画"
+      },
+      "source_url": "https://www.city.asaka.lg.jp/soshiki/2/shiseihoushin08.html",
+      "source_title": "令和8年度施政方針"
+    },
+    {
+      "id": "asaka-topic-demand-transport",
+      "title": "高齢者・妊産婦等向け「デマンド交通（タクシー補助）」の実証実験",
+      "category": "urban",
+      "badge": "令和8年7月開始",
+      "summary": "バス停までの移動が困難な75歳以上の高齢者、妊産婦、要支援・要介護認定者、運転免許自主返納者などを対象に、タクシー利用料を補助する実証実験を令和8年7月から実施しています。",
+      "background": "公共交通と福祉移送のはざまにいる外出困難な市民が増え、買い物や通院などの移動手段確保が議会でも繰り返し議論されてきました。",
+      "impact_on_citizens": "町内会・地域サロン・通院など高齢者の日常の足を支える選択肢が増え、地域での支え合いや案内活動とも密接に関係します。",
+      "budget_or_schedule": "令和8年7月から実証実験開始（朝霞台駅南口や公共交通空白地区の取組と並行）",
+      "related_department": "都市建設部 まちづくり推進課・福祉関係各課",
+      "related_minutes_filter": {
+        "category": "urban",
+        "q": "デマンド"
+      },
+      "source_url": "https://www.city.asaka.lg.jp/soshiki/1/2026-4.html",
+      "source_title": "市長からの手紙 令和8年4月"
+    },
+    {
+      "id": "asaka-topic-school-environment",
+      "title": "中学校35人学級への段階的対応・学校施設改修と教職員働き方改革",
+      "category": "education",
+      "badge": "教育・学校",
+      "summary": "令和8年度から中学校で35人学級が段階的に始まることに伴う第三中学校の教室転用工事、第十小学校の校舎・プール棟大規模改修、GIGAスクール端末更新、教職員の働き方改革が進められています。",
+      "background": "人口増に伴う児童生徒数への対応、築年数の経過した校舎の更新、全国的な教員不足・長時間勤務が背景にあります。",
+      "impact_on_citizens": "令和8年度当初予算の教育費は前年度補正後比27.9%増（約60.2億円）。学校の教室配置や工事期間中の安全管理、ICT運用、部活動の地域移行などの現場対応に直結します。",
+      "budget_or_schedule": "令和8年度教育費予算 60億2,149万円（前年度比+27.9%）",
+      "related_department": "学校教育部（教育管理課・学校教育課等）",
+      "related_minutes_filter": {
+        "category": "education"
+      },
+      "source_url": "https://www.city.asaka.lg.jp/uploaded/attachment/112019.pdf",
+      "source_title": "令和8年度一般会計予算概要"
+    },
+    {
+      "id": "asaka-topic-community-disaster",
+      "title": "地域のつながり・自治会支援と避難所・防災対策の見直し",
+      "category": "community",
+      "badge": "地域・防災",
+      "summary": "自治会・町内会やシニアクラブの担い手不足・高齢化を背景に、デジタルツールの活用や地域活動の継続支援、さらに水害・首都直下地震に備えた避難階段設計や防災体制の強化が議論されています。",
+      "background": "人口は増えているものの町内会・地域団体の加入率や役員の高齢化が課題となり、災害時の共助体制をどう保つかに関心が高まっています。",
+      "impact_on_citizens": "町内会の縮小・見直しや市への要望調整を行ううえで、市がどのような負担軽減策・情報発信支援・防災拠点整備を検討しているかを確認できます。",
+      "budget_or_schedule": "令和8年度：下内間木地区避難階段設計、消防団活動服更新など実施",
+      "related_department": "市民環境部（地域づくり支援課等）・危機管理室",
+      "related_minutes_filter": {
+        "category": "community"
+      },
+      "source_url": "https://www.city.asaka.lg.jp/soshiki/2/shiseihoushin08.html",
+      "source_title": "令和8年度施政方針"
+    },
+    {
+      "id": "asaka-topic-crematorium-waste",
+      "title": "朝霞地区4市共用火葬場の基本計画策定とごみ広域処理施設建設",
+      "category": "environment",
+      "badge": "広域連携",
+      "summary": "志木・和光・新座市と連携する共用火葬場について令和8年11月に設置基本計画が策定されたほか、朝霞市・和光市のごみ広域処理施設の建設工事に着手します。",
+      "background": "老朽化する環境施設の更新と広域での効率的な整備が課題となっており、市民意見交換会やパブリックコメントを経て検討が進められてきました。",
+      "impact_on_citizens": "今後の施設利用の利便性や建設・維持管理費の負担（朝霞和光資源循環組合負担金等）に長期的に関わる大型プロジェクトです。",
+      "budget_or_schedule": "令和8年11月 基本計画策定／令和8年度 ごみ広域処理施設建設着手",
+      "related_department": "市民環境部（環境推進課・資源リサイクル課等）",
+      "related_minutes_filter": {
+        "q": "火葬場"
+      },
+      "source_url": "https://www.city.asaka.lg.jp/life/4/32/",
+      "source_title": "施策・計画（朝霞市公式）"
+    }
+  ]
+}
