@@ -229,7 +229,8 @@
             "source_url": { "type": "string", "pattern": "^https://" }
           }
         },
-        "comparison_note": { "type": "string", "minLength": 10 }
+        "comparison_note": { "type": "string", "minLength": 10 },
+        "has_fiscal_detail": { "type": "boolean" }
       }
     },
     "recent_topics": {

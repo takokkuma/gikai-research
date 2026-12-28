@@ -17,12 +17,25 @@ import type { BreakdownItem, FiscalTrendPoint } from '../types/municipality';
 interface BreakdownChartProps {
   items: BreakdownItem[];
   unitLabel?: string;
+  onSelectItem?: (label: string) => void;
+  hintText?: string;
 }
 
-export function BreakdownBarChart({ items, unitLabel = '億円' }: BreakdownChartProps) {
+export function BreakdownBarChart({
+  items,
+  unitLabel = '億円',
+  onSelectItem,
+  hintText,
+}: BreakdownChartProps) {
   const chartHeight = Math.max(250, items.length * 32);
+  const interactive = Boolean(onSelectItem);
   return (
     <div className="space-y-3">
+      {interactive && hintText ? (
+        <p className="text-[11px] text-[var(--color-ai)] bg-[var(--color-ai-light)]/60 rounded-md px-2.5 py-1.5 m-0">
+          {hintText}
+        </p>
+      ) : null}
       <div className="w-full" style={{ height: `${chartHeight}px` }}>
         <ResponsiveContainer width="100%" height="100%">
           <BarChart
@@ -57,12 +70,23 @@ export function BreakdownBarChart({ items, unitLabel = '億円' }: BreakdownChar
               formatter={(value, _name, item) => {
                 const payload = item?.payload as BreakdownItem | undefined;
                 return [
-                  `${Number(value).toFixed(1)}${unitLabel} (${payload?.share_pct?.toFixed(1) ?? '—'}%)`,
+                  `${Number(value).toFixed(1)}${unitLabel} (${payload?.share_pct?.toFixed(1) ?? '—'}%)${interactive ? '・クリックで詳細' : ''}`,
                   '金額・構成比',
                 ];
               }}
             />
-            <Bar dataKey="amount_oku" radius={[0, 4, 4, 0]} maxBarSize={26}>
+            <Bar
+              dataKey="amount_oku"
+              radius={[0, 4, 4, 0]}
+              maxBarSize={26}
+              className={interactive ? 'cursor-pointer' : undefined}
+              onClick={(entry) => {
+                if (!onSelectItem) return;
+                const label = (entry as { label?: string; payload?: { label?: string } })?.label ??
+                  (entry as { payload?: { label?: string } })?.payload?.label;
+                if (label) onSelectItem(label);
+              }}
+            >
               {items.map((entry, idx) => (
                 <Cell key={entry.label} fill={CHART_PALETTE[idx % CHART_PALETTE.length]} />
               ))}
@@ -70,23 +94,62 @@ export function BreakdownBarChart({ items, unitLabel = '億円' }: BreakdownChar
           </BarChart>
         </ResponsiveContainer>
       </div>
-      <ul className="space-y-1.5 text-xs text-[var(--color-ink-secondary)] border-t border-[var(--color-line)] pt-3">
+      <ul className="space-y-1 text-xs text-[var(--color-ink-secondary)] border-t border-[var(--color-line)] pt-3 list-none pl-0 m-0">
         {items.map((item, idx) => (
-          <li key={item.label} className="flex items-start justify-between gap-3">
-            <span className="flex items-start gap-2 min-w-0">
-              <span
-                className="w-2.5 h-2.5 rounded-sm mt-1 shrink-0"
-                style={{ backgroundColor: CHART_PALETTE[idx % CHART_PALETTE.length] }}
-                aria-hidden="true"
-              />
-              <span className="min-w-0">
-                <strong className="text-[var(--color-ink)] font-medium">{item.label}</strong>
-                {item.note ? <span className="text-[var(--color-ink-muted)]"> — {item.note}</span> : null}
-              </span>
-            </span>
-            <span className="tabular-nums whitespace-nowrap text-[var(--color-ink)] font-medium">
-              {item.amount_oku.toFixed(1)}億円 ({item.share_pct.toFixed(1)}%)
-            </span>
+          <li key={item.label}>
+            {interactive ? (
+              <button
+                type="button"
+                onClick={() => onSelectItem?.(item.label)}
+                className="w-full text-left flex items-start justify-between gap-3 px-2 py-1.5 -mx-2 rounded-md hover:bg-[var(--color-ai-light)]/70 transition-colors cursor-pointer group"
+              >
+                <span className="flex items-start gap-2 min-w-0">
+                  <span
+                    className="w-2.5 h-2.5 rounded-sm mt-1 shrink-0"
+                    style={{ backgroundColor: CHART_PALETTE[idx % CHART_PALETTE.length] }}
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0">
+                    <strong className="text-[var(--color-ink)] group-hover:text-[var(--color-ai)] font-medium underline decoration-transparent group-hover:decoration-[var(--color-ai)] underline-offset-2 transition-colors">
+                      {item.label}
+                    </strong>
+                    {item.note ? (
+                      <span className="text-[var(--color-ink-muted)]"> — {item.note}</span>
+                    ) : null}
+                  </span>
+                </span>
+                <span className="flex items-center gap-1.5 tabular-nums whitespace-nowrap text-[var(--color-ink)] font-medium shrink-0">
+                  <span>
+                    {item.amount_oku.toFixed(1)}億円 ({item.share_pct.toFixed(1)}%)
+                  </span>
+                  <span
+                    className="text-[11px] text-[var(--color-ai)] opacity-75 group-hover:opacity-100"
+                    aria-hidden="true"
+                  >
+                    内訳→
+                  </span>
+                </span>
+              </button>
+            ) : (
+              <div className="flex items-start justify-between gap-3 py-0.5">
+                <span className="flex items-start gap-2 min-w-0">
+                  <span
+                    className="w-2.5 h-2.5 rounded-sm mt-1 shrink-0"
+                    style={{ backgroundColor: CHART_PALETTE[idx % CHART_PALETTE.length] }}
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0">
+                    <strong className="text-[var(--color-ink)] font-medium">{item.label}</strong>
+                    {item.note ? (
+                      <span className="text-[var(--color-ink-muted)]"> — {item.note}</span>
+                    ) : null}
+                  </span>
+                </span>
+                <span className="tabular-nums whitespace-nowrap text-[var(--color-ink)] font-medium">
+                  {item.amount_oku.toFixed(1)}億円 ({item.share_pct.toFixed(1)}%)
+                </span>
+              </div>
+            )}
           </li>
         ))}
       </ul>

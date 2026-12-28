@@ -157,8 +157,238 @@ export interface MunicipalityOverview {
       source_url: string;
     };
     comparison_note: string;
+    has_fiscal_detail?: boolean;
   };
   recent_topics: RecentTopic[];
+}
+
+export interface LabeledAmount {
+  label: string;
+  amount_yen: number | null;
+}
+
+export interface RevenueItemDetail {
+  name: string;
+  r7_yen: number | null;
+  r6_yen: number | null;
+  diff_yen: number | null;
+  details: LabeledAmount[];
+}
+
+export interface RevenueCategoryDetail {
+  name: string;
+  r7_yen: number;
+  r6_yen: number;
+  diff_yen: number;
+  items: RevenueItemDetail[];
+}
+
+export interface RevenueOverviewGroup {
+  label: string;
+  note: string;
+  r7_yen: number;
+  r6_yen: number;
+  diff_yen: number;
+  share_pct: number;
+  categories: RevenueCategoryDetail[];
+}
+
+export interface ExpProjectNode {
+  name: string;
+  r7_yen: number | null;
+  r6_yen: number | null;
+  diff_yen: number | null;
+  main_items: LabeledAmount[];
+  note: string;
+  achievement_refs: string[];
+  outsourcing_refs: string[];
+}
+
+export interface ExpMokuNode {
+  name: string;
+  r7_yen: number | null;
+  r6_yen: number | null;
+  diff_yen: number | null;
+  outsourcing_total_yen: number;
+  outsourcing_count: number;
+  projects: ExpProjectNode[];
+  achievement_refs: string[];
+}
+
+export interface ExpKouNode {
+  name: string;
+  r7_yen: number | null;
+  r6_yen: number | null;
+  diff_yen: number | null;
+  mokus: ExpMokuNode[];
+}
+
+export interface ExpKanNode {
+  name: string;
+  r7_yen: number | null;
+  r6_yen: number | null;
+  diff_yen: number | null;
+  kous: ExpKouNode[];
+}
+
+export interface ExpOverviewGroup {
+  label: string;
+  note: string;
+  r7_yen: number;
+  r6_yen: number;
+  diff_yen: number;
+  share_pct: number;
+  kans: ExpKanNode[];
+}
+
+export interface NatureGroupSummary {
+  name: string;
+  r7_thousand: number;
+  r7_pct: number;
+  r6_thousand: number;
+  r6_pct: number;
+  diff_thousand: number;
+  yoy_pct: number;
+  trend_r2_to_r7_thousand: number[];
+}
+
+export interface NatureItemDetail {
+  group: string;
+  name: string;
+  r7_thousand: number;
+  r7_pct: number;
+  r6_thousand: number;
+  r6_pct: number;
+  diff_thousand: number;
+  yoy_pct: number;
+  description: string;
+  related_setsu_codes: number[];
+}
+
+export interface SetsuBreakdownItem {
+  code: number;
+  name: string;
+  initial_r7_yen: number | null;
+  final_r7_yen: number | null;
+  actual_r7_yen: number;
+  share_r7_pct: number | null;
+  exec_rate_r7_pct: number | null;
+  actual_r6_yen: number | null;
+  diff_yen: number | null;
+  yoy_pct: number | string | null;
+  by_kan: { kan: string; amount_yen: number }[];
+}
+
+export interface AchievementRecord {
+  id: string;
+  kan: string;
+  kou: string;
+  moku: string;
+  department: string;
+  name: string;
+  budget_current_yen: number | null;
+  settlement_yen: number | null;
+  effect: string;
+  sub_projects: { name: string; amount_yen: number | null; overview: string }[];
+  funding: {
+    national_yen: number;
+    prefectural_yen: number;
+    bond_yen: number;
+    other_yen: number;
+    general_yen: number;
+  };
+  pdf_page: number;
+}
+
+export interface OutsourcingRecord {
+  id: string;
+  kan: string;
+  kou: string;
+  moku: string;
+  project: string;
+  category_label: string;
+  description: string;
+  amount_yen: number;
+  vendor: string;
+}
+
+export interface FiscalDetail {
+  schema_version: string;
+  meta: {
+    city_slug: string;
+    city_name: string;
+    fiscal_year: string;
+    last_updated: string;
+    basis_note: string;
+    sources: SourceLink[];
+  };
+  totals: {
+    revenue_r7_yen: number;
+    revenue_r6_yen: number;
+    revenue_diff_yen: number;
+    expenditure_r7_yen: number;
+    expenditure_r6_yen: number;
+    expenditure_diff_yen: number;
+    balance_yen: number;
+    carry_over_next_year_yen: number;
+    outsourcing_total_yen: number;
+    outsourcing_count: number;
+    achievement_count: number;
+    project_count: number;
+  };
+  revenue: {
+    autonomous_summary: {
+      autonomous_r7_yen: number;
+      autonomous_share_pct: number;
+      autonomous_diff_yen: number;
+      autonomous_yoy_pct: number;
+      dependent_r7_yen: number;
+      dependent_share_pct: number;
+      dependent_diff_yen: number;
+      dependent_yoy_pct: number;
+    };
+    overview_groups: RevenueOverviewGroup[];
+  };
+  expenditure_purpose: {
+    overview_groups: ExpOverviewGroup[];
+  };
+  expenditure_nature: {
+    groups: NatureGroupSummary[];
+    items: NatureItemDetail[];
+    setsu_breakdown: SetsuBreakdownItem[];
+    overview_mapping: Record<string, { nature_names: string[]; setsu_codes: number[] }>;
+    note: string;
+  };
+  achievements: AchievementRecord[];
+  outsourcing: OutsourcingRecord[];
+  funds_summary: {
+    r6_total_thousand: number;
+    r7_total_thousand: number;
+    diff_thousand: number;
+    tsumitate_r7_thousand: number;
+    teigaku_r7_thousand: number;
+    items: {
+      category: string;
+      name: string;
+      r6_end_thousand: number;
+      diff_thousand: number;
+      r7_end_thousand: number;
+    }[];
+  };
+  special_taxes_note: string;
+  special_taxes_summary: {
+    key: string;
+    title: string;
+    revenue_thousand: number;
+    note: string;
+  }[];
+  reserve_usage: {
+    kan: string;
+    moku: string;
+    project: string;
+    detail: string;
+    amount_thousand: number;
+  }[];
 }
 
 export interface SessionMeta {

@@ -1,5 +1,10 @@
 import { useEffect, useState } from 'react';
-import type { CitiesIndex, MunicipalityMinutes, MunicipalityOverview } from '../types/municipality';
+import type {
+  CitiesIndex,
+  FiscalDetail,
+  MunicipalityMinutes,
+  MunicipalityOverview,
+} from '../types/municipality';
 
 const cache = new Map<string, unknown>();
 
@@ -67,4 +72,8 @@ export function useCityOverview(slug: string | undefined) {
 
 export function useCityMinutes(slug: string | undefined) {
   return useJsonResource<MunicipalityMinutes>(slug ? `data/${slug}/minutes.json` : null);
+}
+
+export function useCityFiscalDetail(slug: string | undefined, enabled: boolean) {
+  return useJsonResource<FiscalDetail>(slug && enabled ? `data/${slug}/fiscal_detail.json` : null);
 }

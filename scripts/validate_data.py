@@ -145,6 +145,48 @@ def validate_all() -> int:
             f"stances={dict(sorted(stance_counts.items()))}"
         )
 
+        # Optional fiscal_detail.json validation & exact-yen reconciliation
+        fiscal_detail_path = DATA_DIR / slug / "fiscal_detail.json"
+        if fiscal_detail_path.exists():
+            fd = load_json(fiscal_detail_path)
+            validate_schema(fd, "fiscal_detail.schema.json", f"{slug}/fiscal_detail.json", errors)
+            if fd.get("meta", {}).get("city_slug") != slug:
+                errors.append(
+                    f"[{slug}/fiscal_detail.json] meta.city_slug != '{slug}'"
+                )
+            totals = fd.get("totals", {})
+            rev_sum = sum(g.get("r7_yen", 0) for g in fd.get("revenue", {}).get("overview_groups", []))
+            if rev_sum != totals.get("revenue_r7_yen"):
+                errors.append(
+                    f"[{slug}/fiscal_detail.json] revenue groups sum ({rev_sum}) != totals.revenue_r7_yen ({totals.get('revenue_r7_yen')})"
+                )
+            exp_sum = sum(g.get("r7_yen", 0) for g in fd.get("expenditure_purpose", {}).get("overview_groups", []))
+            if exp_sum != totals.get("expenditure_r7_yen"):
+                errors.append(
+                    f"[{slug}/fiscal_detail.json] expenditure groups sum ({exp_sum}) != totals.expenditure_r7_yen ({totals.get('expenditure_r7_yen')})"
+                )
+            setsu_sum = sum(s.get("actual_r7_yen", 0) for s in fd.get("expenditure_nature", {}).get("setsu_breakdown", []))
+            if setsu_sum != totals.get("expenditure_r7_yen"):
+                errors.append(
+                    f"[{slug}/fiscal_detail.json] setsu sum ({setsu_sum}) != totals.expenditure_r7_yen ({totals.get('expenditure_r7_yen')})"
+                )
+            itaku_list = fd.get("outsourcing", [])
+            itaku_sum = sum(it.get("amount_yen", 0) for it in itaku_list)
+            if itaku_sum != totals.get("outsourcing_total_yen") or len(itaku_list) != totals.get("outsourcing_count"):
+                errors.append(
+                    f"[{slug}/fiscal_detail.json] outsourcing sum/count mismatch: {itaku_sum}/{len(itaku_list)}"
+                )
+            ach_list = fd.get("achievements", [])
+            if len(ach_list) != totals.get("achievement_count"):
+                errors.append(
+                    f"[{slug}/fiscal_detail.json] achievement count mismatch: {len(ach_list)} != {totals.get('achievement_count')}"
+                )
+            print(
+                f"FiscalDetail [{slug}]: rev={rev_sum:,} | exp={exp_sum:,} | "
+                f"projects={totals.get('project_count')} | achievements={len(ach_list)} | "
+                f"outsourcing={len(itaku_list)} ({itaku_sum:,} yen)"
+            )
+
     if errors:
         print("\nVALIDATION FAILED:", file=sys.stderr)
         for err in errors:
