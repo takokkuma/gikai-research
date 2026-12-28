@@ -43,9 +43,14 @@ export function MinuteCard({ item, onOpen, onTagClick }: MinuteCardProps) {
         </span>
       </div>
 
-      <h3 className="text-lg font-bold text-[var(--color-ink)] leading-snug m-0">
-        {item.title}
-      </h3>
+      <div className="space-y-1">
+        <h3 className="text-lg font-bold text-[var(--color-ink)] leading-snug m-0">
+          {item.plain_title}
+        </h3>
+        <p className="text-xs font-medium text-[var(--color-ink-muted)] leading-snug m-0">
+          {item.title}
+        </p>
+      </div>
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[var(--color-ink-muted)]">
         <span className="inline-flex items-center gap-1 tabular-nums">

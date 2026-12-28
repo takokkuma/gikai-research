@@ -181,6 +181,7 @@ export interface MinuteItem {
   meeting_name: string;
   date: string;
   title: string;
+  plain_title: string;
   category: CategoryKey;
   sub_categories: CategoryKey[];
   tags: string[];

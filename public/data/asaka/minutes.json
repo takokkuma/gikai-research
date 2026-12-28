@@ -62,6 +62,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-28",
       "title": "議案第48号：一般会計補正予算第3号（GIGA端末交付金・施設改修増額）",
+      "plain_title": "小中学生タブレット更新と公民館改修で7,007万円を追加",
       "category": "finance",
       "sub_categories": [
         "education",
@@ -122,6 +123,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-18",
       "title": "令和9年度予算編成方針とふるさと納税減収・物価高騰対策",
+      "plain_title": "ふるさと納税で約8.2億円減収、来年度の市のお金の使い方",
       "category": "finance",
       "sub_categories": [
         "economy",
@@ -182,6 +184,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-18",
       "title": "都市計画マスタープランと歩道確保・朝霞台駅周辺・バス減便対策",
+      "plain_title": "歩道のない道路・朝霞台駅周辺・減便したバスの対策は？",
       "category": "urban",
       "sub_categories": [
         "community"
@@ -239,6 +242,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-18",
       "title": "DX推進方針・書かない窓口改革とオンライン申請の実態・KPI",
+      "plain_title": "市役所のデジタル化、「市民の待ち時間」はどれだけ減る？",
       "category": "finance",
       "sub_categories": [
         "community",
@@ -297,6 +301,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-17",
       "title": "地元商業者・都市農業の支援施策と地域公共交通の持続可能性",
+      "plain_title": "物価高や人手不足の中、地元のお店・農家・バスをどう支える？",
       "category": "economy",
       "sub_categories": [
         "urban",
@@ -356,6 +361,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-17",
       "title": "自助・共助・公助の防災体制と避難所運営・企業BCP・熱中症対策",
+      "plain_title": "避難所訓練の参加者が倍増！企業の防災や暑さ対策の課題",
       "category": "community",
       "sub_categories": [
         "economy",
@@ -414,6 +420,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-17",
       "title": "高齢者等住宅改善費補助の実績と温熱環境・住まいのサポートブック改修",
+      "plain_title": "高齢者向け住宅補助は断熱が対象外、支援制度の早見表を冊子に追加へ",
       "category": "welfare",
       "sub_categories": [
         "environment",
@@ -473,6 +480,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-17",
       "title": "学校教育における生成AIの利活用ルール整備と教職員研修",
+      "plain_title": "小中学校での生成AI、先生の仕事では開始・授業はまだ準備中",
       "category": "education",
       "sub_categories": [],
       "tags": [
@@ -529,6 +537,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-17",
       "title": "首都直下地震基本計画変更への対応と住宅密集地の地震火災対策",
+      "plain_title": "国の首都直下地震計画が11年ぶりに見直し、火災対策どうする？",
       "category": "community",
       "sub_categories": [
         "urban"
@@ -586,6 +595,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-17",
       "title": "不登校支援・スペシャルサポートルーム体制と切れ目ない他課連携",
+      "plain_title": "不登校の子どもを支える校内スペースと、進学で不利にならない工夫",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -644,6 +654,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "外国人住民の増加に伴う税・国保滞納状況と地域生活ルールの周知",
+      "plain_title": "外国人住民が5,474人に増加、多言語での納税案内を開始",
       "category": "community",
       "sub_categories": [
         "finance",
@@ -704,6 +715,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "自治会・町内会のデジタル化支援と民間事業者との連携協定",
+      "plain_title": "町内会の回覧板などをスマホ化する動き、広がるための課題は？",
       "category": "community",
       "sub_categories": [
         "finance"
@@ -762,6 +774,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "自主防災組織・避難行動要支援者台帳の実効性と避難所運営訓練",
+      "plain_title": "高齢化・人手不足の中、町内会まかせの防災で大丈夫？",
       "category": "community",
       "sub_categories": [
         "welfare"
@@ -820,6 +833,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "感震ブレーカー普及と防犯カメラ設置・自治会支援の強化",
+      "plain_title": "地震火災を防ぐ装置と、自治会の防犯カメラ補助をどう進める？",
       "category": "community",
       "sub_categories": [
         "urban"
@@ -880,6 +894,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "一人暮らし・身寄りのない高齢者支援と社会福祉法改正への対応",
+      "plain_title": "頼れる親族がいない一人暮らしの高齢者をどう支える？",
       "category": "welfare",
       "sub_categories": [
         "community"
@@ -937,6 +952,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "マンション防災対策支援と避難所開設キット・災害用井戸の整備",
+      "plain_title": "マンションの災害対策と、停電時の避難所の暑さ対策は？",
       "category": "community",
       "sub_categories": [
         "urban"
@@ -994,6 +1010,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "デマンド交通実証実験の利用実績と軽度障害者等への対象拡大",
+      "plain_title": "予約制の乗り合いタクシー実験、対象をさらに広げられる？",
       "category": "urban",
       "sub_categories": [
         "welfare",
@@ -1053,6 +1070,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "放課後子ども教室の利用実績拡大と第五小学校での新設・一体運営",
+      "plain_title": "放課後に学校で遊べる居場所、来年度は五小にも新設へ",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -1112,6 +1130,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "公設民営保育園の公私連携型移行と公立保育園の在り方",
+      "plain_title": "市立・公設民営の保育園の運営方法を見直す理由は？",
       "category": "childcare",
       "sub_categories": [
         "finance"
@@ -1169,6 +1188,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-16",
       "title": "リサイクルプラザからリユースショップへの移行効果と運営課題",
+      "plain_title": "不用品の委託販売をやめ「リユースショップ」に変更した効果",
       "category": "environment",
       "sub_categories": [
         "finance",
@@ -1227,6 +1247,7 @@
       "meeting_name": "令和8年9月 民生常任委員会",
       "date": "2026-09-14",
       "title": "議案第44号審査：放課後児童クラブ3施設の指定管理者変更と職員処遇",
+      "plain_title": "3つの学童保育を民間へ切り替える審査、スタッフ増と処遇が議論に",
       "category": "childcare",
       "sub_categories": [
         "education"
@@ -1285,6 +1306,7 @@
       "meeting_name": "令和8年9月 建設常任委員会",
       "date": "2026-09-14",
       "title": "令和7年度上下水道事業会計決算：老朽管耐震化・県水単価改定と雨水・止水板対策",
+      "plain_title": "古い水道管の耐震化は約67%、県から買う水の値上がりも課題",
       "category": "environment",
       "sub_categories": [
         "urban",
@@ -1347,6 +1369,7 @@
       "meeting_name": "令和8年9月 教育環境常任委員会",
       "date": "2026-09-11",
       "title": "決算・補正予算審査（教育）：学校給食の質維持・PEN食器変更と水泳学習検証",
+      "plain_title": "学校給食の副菜減少の経緯と、割れにくいおわんへの変更予算",
       "category": "education",
       "sub_categories": [
         "environment",
@@ -1409,6 +1432,7 @@
       "meeting_name": "令和8年9月 教育環境常任委員会",
       "date": "2026-09-10",
       "title": "令和7年度一般会計決算（環境）：ごみ広域処理施設建設費増額申出と窓口支援",
+      "plain_title": "新ごみ処理施設の工事費、業者から約23億円増額の申し出",
       "category": "environment",
       "sub_categories": [
         "finance",
@@ -1469,6 +1493,7 @@
       "meeting_name": "令和8年9月 民生常任委員会",
       "date": "2026-09-10",
       "title": "令和7年度一般会計決算（民生）：民生委員欠員・福祉相談増と生活支援体制",
+      "plain_title": "地域の相談役「民生委員」が20人不足、福祉相談は増加傾向",
       "category": "welfare",
       "sub_categories": [
         "community"
@@ -1527,6 +1552,7 @@
       "meeting_name": "令和8年9月 建設常任委員会",
       "date": "2026-09-09",
       "title": "令和7年度一般会計決算（建設）：歩道整備率・都市計画道路とわくわくワゴン",
+      "plain_title": "安全な歩道がある主要道路は約33%、小型ワゴンの停車先も拡大",
       "category": "urban",
       "sub_categories": [
         "community"
@@ -1587,6 +1613,7 @@
       "meeting_name": "令和8年9月 総務常任委員会",
       "date": "2026-09-08",
       "title": "令和7年度一般会計決算（総務）：市税・不納欠損と個別避難計画・消防団",
+      "plain_title": "市の納税率は98.46%と高水準、個別避難計画や消防団に課題",
       "category": "finance",
       "sub_categories": [
         "community"
@@ -1648,6 +1675,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-04",
       "title": "議案第36号・第43号質疑：自転車駐車場の機械化経費と北朝霞駅西口調査",
+      "plain_title": "駅前の駐輪場を機械化、北朝霞駅西口モニュメントの移設調査",
       "category": "urban",
       "sub_categories": [
         "finance"
@@ -1705,6 +1733,7 @@
       "meeting_name": "令和8年9月 定例会（第3回）本会議",
       "date": "2026-09-03",
       "title": "議案第30号質疑：朝霞地区4市共用火葬場設置事業の負担金と組合移管予定",
+      "plain_title": "4市共同の火葬場計画、朝霞市の負担と運営の引き継ぎ予定",
       "category": "community",
       "sub_categories": [
         "finance"
@@ -1762,6 +1791,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-24",
       "title": "市役所開庁時間短縮（7月試行）と時間外勤務1,500万円削減見込",
+      "plain_title": "市役所の窓口時間を短縮するテスト、残業1,500万円減を目指す",
       "category": "finance",
       "sub_categories": [
         "community"
@@ -1819,6 +1849,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-24",
       "title": "国の標準化に伴う納税通知書の新書式への意見約50件と市の対応",
+      "plain_title": "納税通知書の「文字が小さい」と約50件の声、市の対応は？",
       "category": "finance",
       "sub_categories": [
         "community"
@@ -1876,6 +1907,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-24",
       "title": "不登校卒業後の「15歳の壁」解消とひきこもり予防・移行支援",
+      "plain_title": "不登校だった中学生の卒業後の孤立「15歳の壁」をどう防ぐ？",
       "category": "welfare",
       "sub_categories": [
         "education",
@@ -1936,6 +1968,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-24",
       "title": "原油・ナフサ高騰の全庁・市内事業者影響と食料品支援金進捗",
+      "plain_title": "石油製品や燃料の値上がりが、学校給食や工事に与えている影響",
       "category": "economy",
       "sub_categories": [
         "finance",
@@ -2005,6 +2038,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "企業との連携協定154件の管理・公開と市民協働指針の見直し",
+      "plain_title": "市と企業の協力の約束が154件、一覧公開とルール整理へ",
       "category": "community",
       "sub_categories": [
         "economy"
@@ -2063,6 +2097,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "障害福祉サービスの地域区分（5級地据置）と人材確保・人権擁護",
+      "plain_title": "障害福祉サービスの地域区分を据え置き、スタッフ確保は大丈夫？",
       "category": "welfare",
       "sub_categories": [
         "finance"
@@ -2122,6 +2157,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "4市共用火葬場・ごみ広域処理施設建設と今後の財政負担見通し",
+      "plain_title": "新しい火葬場とごみ処理施設、これからの大きな出費にどう備える？",
       "category": "finance",
       "sub_categories": [
         "environment",
@@ -2181,6 +2217,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "闇バイト強盗・特殊詐欺（被害1.69億円）への防犯対策と地域連携",
+      "plain_title": "特殊詐欺の被害が約1.69億円、闇バイトや防犯への対策は？",
       "category": "community",
       "sub_categories": [
         "education"
@@ -2239,6 +2276,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "町内会加入率低下（34.5%）対策と「tetoru」による地域情報発信",
+      "plain_title": "町内会の加入率が34.5%に低下、学校連絡アプリで案内できる？",
       "category": "community",
       "sub_categories": [
         "education",
@@ -2298,6 +2336,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "市庁舎長寿命化改修工事の入札不調と事業の一旦見送り決定",
+      "plain_title": "市役所本庁舎の改修工事、応募する会社がなくいったん見送り",
       "category": "finance",
       "sub_categories": [
         "urban"
@@ -2355,6 +2394,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-23",
       "title": "不登校児童生徒462人への対応とSSR・メタバース活用の課題",
+      "plain_title": "不登校の小中学生が462人に、安心して過ごせる別室を全小学校へ",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -2413,6 +2453,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "ゼロカーボン39アクション推進と生ごみコンポスト・堆肥化",
+      "plain_title": "2050年CO2実質ゼロ宣言と、学校給食の生ごみを肥料にする取組",
       "category": "environment",
       "sub_categories": [
         "community"
@@ -2470,6 +2511,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "たばこポイ捨て実態調査と北朝霞駅西口喫煙所の実証実験検討",
+      "plain_title": "たばこのポイ捨て調査、北朝霞駅西口に仮設喫煙所を置く検討",
       "category": "environment",
       "sub_categories": [
         "urban",
@@ -2529,6 +2571,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "大規模災害時の受援体制・物資集積拠点とラストマイル輸送",
+      "plain_title": "大きな災害時に大量の支援物資をどこに集め、どう届ける？",
       "category": "community",
       "sub_categories": [
         "urban"
@@ -2586,6 +2629,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "子どもの命を守る実践的な火災予防教育と避難訓練の見直し",
+      "plain_title": "火事の本当の怖さに備えるため、学校の避難訓練を見直す提案",
       "category": "education",
       "sub_categories": [
         "community",
@@ -2647,6 +2691,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "麻疹流行への対応とRSウイルス母子免疫ワクチンの定期接種化",
+      "plain_title": "はしか流行への注意と、妊娠中のRSウイルス予防接種が無料に",
       "category": "childcare",
       "sub_categories": [
         "welfare"
@@ -2704,6 +2749,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "教職員の働き方改革に向けたテスト自動採点システム導入の検討",
+      "plain_title": "先生の負担を減らすため、テストの自動採点システムを導入できる？",
       "category": "education",
       "sub_categories": [
         "finance"
@@ -2761,6 +2807,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "第4次子ども読書活動推進計画と電子図書館の児童生徒活用検討",
+      "plain_title": "電子図書館の利用は約9%、学校のタブレットでも使えるように？",
       "category": "education",
       "sub_categories": [
         "childcare"
@@ -2819,6 +2866,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "保育園利用調整（兄弟加点・世帯収入判定・1歳児受皿）の見直し",
+      "plain_title": "入りにくい1歳児クラスなど、保育園の選考ルール見直しの議論",
       "category": "childcare",
       "sub_categories": [
         "community"
@@ -2876,6 +2924,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "児童生徒の熱中症対策と小中学校への冷水給水機設置の課題",
+      "plain_title": "夏の熱中症対策、小中学校への冷水機設置は費用面から慎重",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -2935,6 +2984,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "デマンド交通実証実験（7月開始）と朝11系統減便への対応",
+      "plain_title": "7月からタクシー運賃の半額補助テスト開始、バス減便への対応も",
       "category": "urban",
       "sub_categories": [
         "welfare",
@@ -2993,6 +3043,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-22",
       "title": "能登地震を踏まえた下水道BCP改訂と優先復旧・液状化調査",
+      "plain_title": "能登半島地震を踏まえ、下水道の防災計画とマンホール調査へ",
       "category": "community",
       "sub_categories": [
         "urban"
@@ -3050,6 +3101,7 @@
       "meeting_name": "令和8年6月 教育環境常任委員会",
       "date": "2026-06-17",
       "title": "議案第28号 朝霞第十小学校大規模改修の契約増額とアスベスト処理",
+      "plain_title": "朝霞第十小学校の外壁工事、アスベスト対応で約2,052万円増額",
       "category": "education",
       "sub_categories": [
         "finance"
@@ -3108,6 +3160,7 @@
       "meeting_name": "令和8年6月 教育環境常任委員会",
       "date": "2026-06-17",
       "title": "議案第25号 キャッシュレス決済ポイント還元事業（1億2万6千円）",
+      "plain_title": "PayPayで最大15%戻ってくる市内応援キャンペーンを再び実施",
       "category": "economy",
       "sub_categories": [
         "finance",
@@ -3168,6 +3221,7 @@
       "meeting_name": "令和8年6月 民生常任委員会",
       "date": "2026-06-17",
       "title": "議案第27号 介護保険料の令和8年度特例減免（年収の壁対応）",
+      "plain_title": "税金のルール変更で急に上がった高齢者の介護保険料を特例で減額",
       "category": "welfare",
       "sub_categories": [
         "finance"
@@ -3228,6 +3282,7 @@
       "meeting_name": "令和8年6月 民生常任委員会",
       "date": "2026-06-17",
       "title": "議案第24号 国民健康保険税の低所得者軽減対象拡充（専決処分）",
+      "plain_title": "所得が低い世帯の国民健康保険税、約129人の負担をさらに軽く",
       "category": "welfare",
       "sub_categories": [
         "finance"
@@ -3287,6 +3342,7 @@
       "meeting_name": "令和8年6月 総務常任委員会",
       "date": "2026-06-15",
       "title": "コンビニ交付100円化の恒久性・逆ざやと臨時交付金の使途制限",
+      "plain_title": "コンビニの住民票100円化、1通17円赤字でも続けられる？",
       "category": "finance",
       "sub_categories": [
         "economy",
@@ -3347,6 +3403,7 @@
       "meeting_name": "令和8年6月 定例会（第2回）本会議",
       "date": "2026-06-11",
       "title": "議案第25号 小中学校iPad共同調達不落と単価上昇・予備機見直し",
+      "plain_title": "小中学校のiPad値上がりで入札不調、予算増と予備機減で対応へ",
       "category": "education",
       "sub_categories": [
         "finance"
@@ -3404,6 +3461,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-17",
       "title": "ふるさと納税の流出抑制と彩夏祭花火観覧席の返礼品化",
+      "plain_title": "ふるさと納税で約7億円の減収、彩夏祭の花火観覧席を返礼品に",
       "category": "economy",
       "sub_categories": [
         "finance"
@@ -3462,6 +3520,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-17",
       "title": "自治会・町内会の再編・活性化と外国人住民の地域参加",
+      "plain_title": "加入者が減る自治会・町内会、エリア見直しや外国人の参加は？",
       "category": "community",
       "sub_categories": [
         "economy"
@@ -3525,6 +3584,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-17",
       "title": "閉庁時間16時案と「行かない・書かない市役所」DXの進捗",
+      "plain_title": "市役所の窓口を午後4時閉庁にする案、残業減とデジタル化が狙い",
       "category": "finance",
       "sub_categories": [
         "community",
@@ -3582,6 +3642,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-17",
       "title": "学校給食費の保護者負担（小学校月800円）と物価高対応",
+      "plain_title": "4月からの小学校給食費は月800円負担、中学校は半額を優先",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -3642,6 +3703,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "入札制度の公平性確保と2026年衆議院選挙の運営・不正防止",
+      "plain_title": "市の工事の入札は公平？雪と短期間だった衆院選はどう運営した？",
       "category": "finance",
       "sub_categories": [
         "community"
@@ -3699,6 +3761,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "障害福祉サービス事業者への指導監査と利用者人権擁護",
+      "plain_title": "障害者施設でのトラブルを受け、利用者を守るチェックを強化へ",
       "category": "welfare",
       "sub_categories": [],
       "tags": [
@@ -3754,6 +3817,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "保育待機児童（保留201人）対策と公設民営保育園の民設化",
+      "plain_title": "保育園に入れない子が201人に、公設民営2園の運営見直しも",
       "category": "childcare",
       "sub_categories": [
         "finance"
@@ -3814,6 +3878,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "朝霞地区4市共用火葬場基本計画と一部事務組合への移管日程",
+      "plain_title": "4市共同の火葬場計画、市民の意見を聞いて専門の組合へ移行予定",
       "category": "community",
       "sub_categories": [
         "welfare"
@@ -3871,6 +3936,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "公共交通空白地区解消に向けたデマンド交通と自動運転の検討",
+      "plain_title": "バス停が遠い地域向けに、自動運転バスやタクシー補助を検討",
       "category": "urban",
       "sub_categories": [
         "welfare"
@@ -3927,6 +3993,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "ゼロカーボンシティ宣言キックオフイベントと温暖化対策普及",
+      "plain_title": "「CO2実質ゼロ」宣言イベント開催、市民向けの行動冊子を配布へ",
       "category": "environment",
       "sub_categories": [
         "community"
@@ -3984,6 +4051,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "農家数・農地面積の減少に対する都市農業振興と支援施策",
+      "plain_title": "5年間で農家48軒・畑7ha減少、地元の農業をどう支えている？",
       "category": "economy",
       "sub_categories": [
         "environment"
@@ -4042,6 +4110,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-16",
       "title": "地域デジタル通貨を活用した地域経済循環と給付連携の検討",
+      "plain_title": "市内のお店だけで使える「地域デジタル通貨」を導入できる？",
       "category": "economy",
       "sub_categories": [
         "finance"
@@ -4100,6 +4169,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "産後ケアの予約状況と子育てアプリ「ぽぽるん」の運用",
+      "plain_title": "子育てアプリ「ぽぽるん」1,563件登録、産後ケアの場所増も課題",
       "category": "childcare",
       "sub_categories": [
         "welfare"
@@ -4157,6 +4227,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "第2期学校施設長寿命化計画と朝霞二中改築・財政調整",
+      "plain_title": "古い小中学校の建て替え・修理の10年計画、お金は足りる？",
       "category": "education",
       "sub_categories": [
         "finance"
@@ -4215,6 +4286,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "西武バス「朝24系統」廃止への対応とデマンド交通実証実験",
+      "plain_title": "西武バス「朝24系統」廃止への対策と、7月開始のタクシー補助",
       "category": "urban",
       "sub_categories": [
         "welfare",
@@ -4272,6 +4344,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "中期財政計画の目標値と財政調整基金・単独扶助費の見直し",
+      "plain_title": "令和13年度に市の貯金が底をつく試算、事業の見直しを検討へ",
       "category": "finance",
       "sub_categories": [],
       "tags": [
@@ -4330,6 +4403,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "マンション管理組合の自主防災組織への補助金制度の検討",
+      "plain_title": "マンション管理組合だけの防災活動にも、市の補助金を出せる？",
       "category": "community",
       "sub_categories": [],
       "tags": [
@@ -4387,6 +4461,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "災害関連死の審査体制と福祉避難所開設訓練の再開見通し",
+      "plain_title": "避難生活での「災害関連死」の審査体制と福祉避難所の訓練再開",
       "category": "community",
       "sub_categories": [
         "welfare"
@@ -4445,6 +4520,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "4市広域の在宅医療・介護連携推進事業と相談件数の課題",
+      "plain_title": "在宅医療・介護の4市共同相談窓口、朝霞市からの相談が2件のみ",
       "category": "welfare",
       "sub_categories": [
         "community"
@@ -4501,6 +4577,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "リサイクルプラザ事業再構築と「おいくら」協定の運用",
+      "plain_title": "リサイクルプラザを見直し、「おいくら」提携や人件費削減へ",
       "category": "environment",
       "sub_categories": [
         "finance"
@@ -4557,6 +4634,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "空き家約700件の適正管理と所有者不明・利活用の課題",
+      "plain_title": "放置された空き家が約700件、持ち主不明の建物や活用が課題",
       "category": "urban",
       "sub_categories": [
         "community"
@@ -4617,6 +4695,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-03-12",
       "title": "教職員の負担軽減に向けた学校徴収金管理アプリの導入",
+      "plain_title": "小学校の教材費集金をアプリ化、4校が手続き中・他6校も調整中",
       "category": "education",
       "sub_categories": [],
       "tags": [
@@ -4671,6 +4750,7 @@
       "meeting_name": "令和8年3月 民生常任委員会",
       "date": "2026-03-10",
       "title": "障害者相談支援の施設統合条例（議案第20号）と当事者説明",
+      "plain_title": "障害者の相談窓口の統合案が可決、利用者への事前説明が議論に",
       "category": "welfare",
       "sub_categories": [],
       "tags": [
@@ -4731,6 +4811,7 @@
       "meeting_name": "令和8年3月 建設常任委員会",
       "date": "2026-03-10",
       "title": "上下水道予算審査：県水21%値上げと溝沼・膝折の雨水浸水対策",
+      "plain_title": "県から買う水が21%値上げ、溝沼・膝折の大雨浸水対策も進行中",
       "category": "environment",
       "sub_categories": [
         "urban",
@@ -4792,6 +4873,7 @@
       "meeting_name": "令和8年3月 教育環境常任委員会",
       "date": "2026-03-09",
       "title": "夏休み放課後子ども教室の8校拡充と交通指導員不足への対応",
+      "plain_title": "夏休みに学校で過ごせるプログラムを8校で拡大、見守り員不足も",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -4852,6 +4934,7 @@
       "meeting_name": "令和8年3月 教育環境常任委員会",
       "date": "2026-03-09",
       "title": "三中の35人学級対応（理科室転用）と就学援助の単価引上げ",
+      "plain_title": "三中の35人学級対応で理科室を普通教室に、就学援助も増額へ",
       "category": "education",
       "sub_categories": [
         "childcare"
@@ -4910,6 +4993,7 @@
       "meeting_name": "令和8年3月 民生常任委員会",
       "date": "2026-03-06",
       "title": "福祉部再編「地域共生社会課」新設と重層的支援・成年後見助成",
+      "plain_title": "市役所に「地域共生社会課」を新設、複雑な悩みや成年後見を支援",
       "category": "welfare",
       "sub_categories": [
         "community"
@@ -4974,6 +5058,7 @@
       "meeting_name": "令和8年3月 建設常任委員会",
       "date": "2026-03-04",
       "title": "住宅耐震化率94.49%への再検証と所有者不明空き家の解消見通し",
+      "plain_title": "家の耐震化率は94.49%、持ち主不明の危ない空き家12件も解消へ",
       "category": "urban",
       "sub_categories": [
         "community"
@@ -5033,6 +5118,7 @@
       "meeting_name": "令和8年3月 総務常任委員会",
       "date": "2026-03-04",
       "title": "避難所用足踏み式リフト15基配備と河川監視カメラ増設",
+      "plain_title": "避難所の全小中学校に段差を越えるリフト配備、川のカメラも増設",
       "category": "community",
       "sub_categories": [
         "welfare"
@@ -5089,6 +5175,7 @@
       "meeting_name": "令和8年3月 総務常任委員会",
       "date": "2026-03-04",
       "title": "生成AI導入（LGWAN経由）と標準準拠システム移行後の運用",
+      "plain_title": "市役所で4月から生成AIを仕事に活用、安全な専用回線で運用",
       "category": "finance",
       "sub_categories": [],
       "tags": [
@@ -5144,6 +5231,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-02-20",
       "title": "特別会計予算と国保税・機構改革・福祉条例の改正提案",
+      "plain_title": "保険・水道などの予算と、市役所の組織再編や保険税ルールの提案",
       "category": "welfare",
       "sub_categories": [
         "finance",
@@ -5205,6 +5293,7 @@
       "meeting_name": "令和8年3月 定例会（第1回）本会議",
       "date": "2026-02-20",
       "title": "令和8年度一般会計予算（562.9億円）の方針と重点事業",
+      "plain_title": "朝霞市の令和8年度メイン予算、約563億円の使い道が決定",
       "category": "finance",
       "sub_categories": [
         "education",
@@ -5267,6 +5356,7 @@
       "meeting_name": "本会議（議案審議）",
       "date": "2025-12-18",
       "title": "追加補正予算第4号「物価高対応子育て応援手当」1人2万円の支給",
+      "plain_title": "0〜18歳の子ども1人に2万円を支給、約4.8億円の予算が可決",
       "category": "childcare",
       "sub_categories": [
         "welfare",
@@ -5328,6 +5418,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-16",
       "title": "令和8年度全件査定予算と物価高騰対策・重点支援地方交付金活用",
+      "plain_title": "4年ぶりに全事業をゼロから見直し、国の物価高対策の使い道は？",
       "category": "economy",
       "sub_categories": [
         "finance"
@@ -5385,6 +5476,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-16",
       "title": "避難所受付のデジタル化と在宅・車中泊避難者の把握・訓練見直し",
+      "plain_title": "避難所の受付をQRコードやLINEで簡単にする検討と訓練の工夫",
       "category": "community",
       "sub_categories": [],
       "tags": [
@@ -5439,6 +5531,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-16",
       "title": "学校給食費改定と国の小学校給食無償化基準額（4,700円報道）への対応",
+      "plain_title": "小学校給食費6,000円と国の無償化案4,700円の差額にどう対応？",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -5498,6 +5591,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-16",
       "title": "市内刑法犯認知件数の増加（令和6年1,012件）と防犯・特殊詐欺対策",
+      "plain_title": "市内の犯罪が令和6年は1,012件に増加、自転車盗難や詐欺対策は？",
       "category": "community",
       "sub_categories": [],
       "tags": [
@@ -5552,6 +5646,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-16",
       "title": "市庁舎内での政党機関紙の販売・配布・集金と庁舎管理規則の運用",
+      "plain_title": "市役所の中での政党新聞の販売・集金、庁舎のルールを整理へ",
       "category": "finance",
       "sub_categories": [],
       "tags": [
@@ -5602,6 +5697,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-15",
       "title": "路線バス縮小への対応と高齢者・妊産婦等タクシー補助の実証実験",
+      "plain_title": "路線バス縮小に備え、高齢者・妊産婦など向けタクシー補助の実験",
       "category": "urban",
       "sub_categories": [
         "welfare"
@@ -5658,6 +5754,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-15",
       "title": "国民健康保険税の改定説明会と法定外繰入解消に向けた市の対応",
+      "plain_title": "国民健康保険税の値上げ見込み、市民への説明会スケジュールは？",
       "category": "welfare",
       "sub_categories": [
         "finance"
@@ -5715,6 +5812,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-15",
       "title": "自治会・町内会加入率の低下（34.5%）と市民センターを活用した地域づくり",
+      "plain_title": "町内会の加入率が34.5%に低下、8つの市民センターも活用へ",
       "category": "community",
       "sub_categories": [],
       "tags": [
@@ -5769,6 +5867,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-15",
       "title": "在宅避難前提の防災備蓄・市民認知と感震ブレーカー・充電対策",
+      "plain_title": "大地震では多くが自宅避難に、家庭の備蓄や停電火災対策は十分？",
       "category": "community",
       "sub_categories": [],
       "tags": [
@@ -5823,6 +5922,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-15",
       "title": "中期財政計画の策定背景と令和12年度の財政調整基金枯渇見通し",
+      "plain_title": "何もしないと令和12年度に市の貯金が底をつく試算、今後の見通し",
       "category": "finance",
       "sub_categories": [],
       "tags": [
@@ -5877,6 +5977,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-15",
       "title": "「不登校」の用語の受け止め方と学校以外の学びの保障・周知",
+      "plain_title": "「不登校」という言葉の受け止め方と、学校以外の学び方の周知",
       "category": "education",
       "sub_categories": [],
       "tags": [
@@ -5931,6 +6032,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "豪雨の事前対応と防災士・地域防災アドバイザー育成の強化",
+      "plain_title": "ゲリラ豪雨への備えと、地域の防災リーダー「防災士」を増やす検討",
       "category": "community",
       "sub_categories": [],
       "tags": [
@@ -5985,6 +6087,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "インクルーシブ教育へ向けた「サポーターズカレッジ」の教職員周知",
+      "plain_title": "障害のある子もない子も学ぶため、先生向け動画研修をさらに周知",
       "category": "education",
       "sub_categories": [
         "welfare"
@@ -6041,6 +6144,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "小学校スペシャルサポートルームの全校設置推進と相談室利用格差",
+      "plain_title": "教室に入りづらい小学生の別室サポート、すべての小学校に拡大へ",
       "category": "education",
       "sub_categories": [
         "childcare"
@@ -6097,6 +6201,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "木造住宅密集地（朝志ケ丘地区）の延焼対策と感震ブレーカー普及",
+      "plain_title": "古い木造住宅が並ぶ朝志ケ丘、地震火災を防ぐ装置の普及が課題",
       "category": "community",
       "sub_categories": [
         "urban"
@@ -6154,6 +6259,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "放課後児童クラブの定員超過申込と放課後子ども教室の予約制廃止",
+      "plain_title": "学童保育は定員超え申込が約350人、放課後子ども教室の予約改善",
       "category": "childcare",
       "sub_categories": [
         "education"
@@ -6211,6 +6317,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "GIGAスクール1人1台端末の活用効果と約7.6億円の更新費用見通し",
+      "plain_title": "1人1台の学習用タブレット、今後4年で約7.6億円かかる更新費用",
       "category": "education",
       "sub_categories": [
         "finance"
@@ -6267,6 +6374,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "成年後見制度の社協法人後見・市民後見育成と中核機関の広域検討",
+      "plain_title": "認知症などで契約が難しい人を支える「成年後見」の体制づくり",
       "category": "welfare",
       "sub_categories": [
         "community"
@@ -6324,6 +6432,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "中学校部活動の地域移行・外部指導者体制と令和10年度に向けた方針",
+      "plain_title": "中学校の休日の部活動を地域の指導者へ、令和10年度の移行準備",
       "category": "education",
       "sub_categories": [
         "community"
@@ -6380,6 +6489,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "不登校児童生徒の増加状況と多様な居場所・相談体制の整備",
+      "plain_title": "不登校の小中学生が453人に、別室やオンラインなど居場所を拡大",
       "category": "education",
       "sub_categories": [
         "childcare"
@@ -6436,6 +6546,7 @@
       "meeting_name": "本会議（一般質問）",
       "date": "2025-12-12",
       "title": "小学校の学校徴収金業務におけるアプリ活用と教職員負担軽減",
+      "plain_title": "小学校の教材費集金をアプリ化、手数料の負担が導入のポイント",
       "category": "education",
       "sub_categories": [],
       "tags": [
@@ -6490,6 +6601,7 @@
       "meeting_name": "教育環境常任委員会",
       "date": "2025-12-09",
       "title": "議案第73号（付託） カーボンニュートラル宣言準備とごみ焼却灰処理",
+      "plain_title": "2050年CO2ゼロ宣言の準備予算と、ごみ処理工場の電気代値上がり",
       "category": "environment",
       "sub_categories": [
         "finance"
@@ -6550,6 +6662,7 @@
       "meeting_name": "教育環境常任委員会",
       "date": "2025-12-09",
       "title": "令和6年請願第2号「学校給食費の半額補助復活と2人目から無償化」審査",
+      "plain_title": "「給食費の半額補助復活・2人目から無料化」の要望を結論先送り",
       "category": "education",
       "sub_categories": [
         "childcare",
@@ -6609,6 +6722,7 @@
       "meeting_name": "民生常任委員会",
       "date": "2025-12-09",
       "title": "議案第82号・第83号 保育施設・学童での虐待通報義務創設と健診見直し",
+      "plain_title": "保育園・学童での虐待の通報を義務化、小さな子の健診も見直し",
       "category": "childcare",
       "sub_categories": [
         "welfare"
@@ -6667,6 +6781,7 @@
       "meeting_name": "民生常任委員会",
       "date": "2025-12-09",
       "title": "議案第73号（付託） 保育士派遣・放課後児童クラブ人件費補正と福祉需要増",
+      "plain_title": "派遣保育士の確保や学童の人件費増など、子育て予算を追加決定",
       "category": "childcare",
       "sub_categories": [
         "welfare"
@@ -6726,6 +6841,7 @@
       "meeting_name": "建設常任委員会",
       "date": "2025-12-05",
       "title": "議案第87号「駐車場設置及び管理条例廃止」（駅前3駐車場の民間貸付）",
+      "plain_title": "朝霞駅・北朝霞駅前の市営駐車場3か所を民間へ貸し出す決定",
       "category": "urban",
       "sub_categories": [
         "finance"
@@ -6783,6 +6899,7 @@
       "meeting_name": "建設常任委員会",
       "date": "2025-12-05",
       "title": "議案第84号「下水道条例改正」（供用開始以来初の使用料改定）",
+      "plain_title": "下水道の使用料を見直し、消費税以外では昭和57年開始以来はじめて",
       "category": "finance",
       "sub_categories": [
         "urban"
@@ -6841,6 +6958,7 @@
       "meeting_name": "総務常任委員会",
       "date": "2025-12-05",
       "title": "議案第76号「部室設置条例改正」（福祉・健康・こどもの3部再編）",
+      "plain_title": "市役所を「福祉部・健康部・こども部」の3つの部に再編する決定",
       "category": "welfare",
       "sub_categories": [
         "childcare"
@@ -6895,6 +7013,7 @@
       "meeting_name": "総務常任委員会",
       "date": "2025-12-05",
       "title": "議案第72号「第6次朝霞市総合計画基本構想」の審査と可決",
+      "plain_title": "今後約10年間の朝霞市の方向性を決める新しい総合計画が可決",
       "category": "community",
       "sub_categories": [
         "finance",

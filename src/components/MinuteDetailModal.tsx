@@ -88,12 +88,17 @@ export function MinuteDetailModal({ item, onClose, onTagClick }: MinuteDetailMod
                 {item.meeting_type === 'plenary' ? '本会議' : '常任委員会'}
               </span>
             </div>
-            <h2
-              id="minute-detail-title"
-              className="text-xl sm:text-2xl font-bold text-[var(--color-ink)] leading-snug m-0"
-            >
-              {item.title}
-            </h2>
+            <div className="space-y-1">
+              <h2
+                id="minute-detail-title"
+                className="text-xl sm:text-2xl font-bold text-[var(--color-ink)] leading-snug m-0"
+              >
+                {item.plain_title}
+              </h2>
+              <p className="text-xs sm:text-sm font-medium text-[var(--color-ink-muted)] leading-snug m-0">
+                {item.title}
+              </p>
+            </div>
             <p className="text-xs text-[var(--color-ink-muted)] m-0 tabular-nums">
               {item.date} ・ {item.session_label} ・ {item.meeting_name}
             </p>
