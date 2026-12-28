@@ -56,6 +56,21 @@
         "title": "朝霞市議会 委員会・会派名簿",
         "url": "https://www.city.asaka.lg.jp/site/shigikai/iinkaimeibo2023.html",
         "note": "令和7年12月18日現在の会派・所属委員会"
+      },
+      {
+        "title": "令和7年度（2025年度）朝霞市一般会計決算資料",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/111966.pdf",
+        "note": "歳入・歳出の款・項・目・事業別内訳、一般会計ベースの性質別推移、節別×款別クロス表、基金現在高"
+      },
+      {
+        "title": "令和7年度（2025年度）主要な施策の成果に関する説明書",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/111964.pdf",
+        "note": "一般会計の各事務事業の成果・効果、主な事業概要、財源内訳"
+      },
+      {
+        "title": "令和7年度（2025年度）一般会計決算委託料内訳",
+        "url": "https://www.city.asaka.lg.jp/uploaded/attachment/111967.pdf",
+        "note": "委託料（節12）の全893件の契約内容・金額・委託先業者名"
       }
     ]
   },
@@ -131,11 +146,26 @@
       "mayor_term": "令和7年3月就任（任期満了：令和11年3月）",
       "council_seats": 23,
       "council_factions": [
-        { "name": "進政会", "seats": 6 },
-        { "name": "あさか未来", "seats": 5 },
-        { "name": "公明党", "seats": 5 },
-        { "name": "無所属", "seats": 5 },
-        { "name": "立憲・歩みの会", "seats": 2 }
+        {
+          "name": "進政会",
+          "seats": 6
+        },
+        {
+          "name": "あさか未来",
+          "seats": 5
+        },
+        {
+          "name": "公明党",
+          "seats": 5
+        },
+        {
+          "name": "無所属",
+          "seats": 5
+        },
+        {
+          "name": "立憲・歩みの会",
+          "seats": 2
+        }
       ],
       "comprehensive_plan": {
         "title": "第6次朝霞市総合計画",
@@ -162,45 +192,211 @@
       "per_capita_expenditure_yen": 378866,
       "per_capita_tax_yen": 176755,
       "revenue_breakdown": [
-        { "label": "市税", "amount_oku": 259.1, "share_pct": 45.3, "note": "市民税・固定資産税など市の主な自主財源" },
-        { "label": "国庫支出金", "amount_oku": 131.4, "share_pct": 23.0, "note": "特定の事業に対する国からの補助金・負担金" },
-        { "label": "県支出金", "amount_oku": 41.9, "share_pct": 7.3, "note": "特定の事業に対する埼玉県からの補助金・負担金" },
-        { "label": "地方消費税交付金", "amount_oku": 35.8, "share_pct": 6.3, "note": "消費税の一部から配分される収入" },
-        { "label": "その他", "amount_oku": 31.5, "share_pct": 5.4, "note": "使用料・手数料、分担金・負担金、各種交付金など" },
-        { "label": "諸収入", "amount_oku": 20.3, "share_pct": 3.5, "note": "他区分に入らない雑入・預金利子・貸付金元利収入など" },
-        { "label": "繰越金", "amount_oku": 18.8, "share_pct": 3.3, "note": "前年度決算の余剰分から持ち越したお金" },
-        { "label": "市債", "amount_oku": 16.2, "share_pct": 2.8, "note": "学校や道路など長く使う施設整備のための借入" },
-        { "label": "繰入金", "amount_oku": 9.1, "share_pct": 1.6, "note": "基金（貯金）の取り崩し等による収入" },
-        { "label": "地方交付税", "amount_oku": 8.4, "share_pct": 1.5, "note": "自治体間の財源格差を調整する国からの交付金" }
+        {
+          "label": "市税",
+          "amount_oku": 259.1,
+          "share_pct": 45.3,
+          "note": "市民税・固定資産税など市の主な自主財源"
+        },
+        {
+          "label": "国庫支出金",
+          "amount_oku": 131.4,
+          "share_pct": 23.0,
+          "note": "特定の事業に対する国からの補助金・負担金"
+        },
+        {
+          "label": "県支出金",
+          "amount_oku": 41.9,
+          "share_pct": 7.3,
+          "note": "特定の事業に対する埼玉県からの補助金・負担金"
+        },
+        {
+          "label": "地方消費税交付金",
+          "amount_oku": 35.8,
+          "share_pct": 6.3,
+          "note": "消費税の一部から配分される収入"
+        },
+        {
+          "label": "その他",
+          "amount_oku": 31.5,
+          "share_pct": 5.4,
+          "note": "使用料・手数料、分担金・負担金、各種交付金など"
+        },
+        {
+          "label": "諸収入",
+          "amount_oku": 20.3,
+          "share_pct": 3.5,
+          "note": "他区分に入らない雑入・預金利子・貸付金元利収入など"
+        },
+        {
+          "label": "繰越金",
+          "amount_oku": 18.8,
+          "share_pct": 3.3,
+          "note": "前年度決算の余剰分から持ち越したお金"
+        },
+        {
+          "label": "市債",
+          "amount_oku": 16.2,
+          "share_pct": 2.8,
+          "note": "学校や道路など長く使う施設整備のための借入"
+        },
+        {
+          "label": "繰入金",
+          "amount_oku": 9.1,
+          "share_pct": 1.6,
+          "note": "基金（貯金）の取り崩し等による収入"
+        },
+        {
+          "label": "地方交付税",
+          "amount_oku": 8.4,
+          "share_pct": 1.5,
+          "note": "自治体間の財源格差を調整する国からの交付金"
+        }
       ],
       "expenditure_by_purpose": [
-        { "label": "民生費", "amount_oku": 306.2, "share_pct": 55.1, "note": "福祉・障がい支援・高齢者・保育・児童手当など" },
-        { "label": "総務費", "amount_oku": 71.0, "share_pct": 12.8, "note": "庁舎管理・徴税・戸籍・選挙・DX・自治会支援など" },
-        { "label": "教育費", "amount_oku": 47.8, "share_pct": 8.6, "note": "小中学校の運営・改修、図書館・公民館・生涯学習など" },
-        { "label": "衛生費", "amount_oku": 42.6, "share_pct": 7.7, "note": "ごみ処理・リサイクル・予防接種・健康増進など" },
-        { "label": "土木費", "amount_oku": 36.5, "share_pct": 6.6, "note": "道路・橋りょう・公園・駅周辺整備・都市計画など" },
-        { "label": "公債費", "amount_oku": 28.4, "share_pct": 5.1, "note": "市債（借金）の元金・利子の返済" },
-        { "label": "その他", "amount_oku": 22.8, "share_pct": 4.1, "note": "消防費、商工費、議会費、農林水産業費、労働費等" }
+        {
+          "label": "民生費",
+          "amount_oku": 306.2,
+          "share_pct": 55.1,
+          "note": "福祉・障がい支援・高齢者・保育・児童手当など"
+        },
+        {
+          "label": "総務費",
+          "amount_oku": 71.0,
+          "share_pct": 12.8,
+          "note": "庁舎管理・徴税・戸籍・選挙・DX・自治会支援など"
+        },
+        {
+          "label": "教育費",
+          "amount_oku": 47.8,
+          "share_pct": 8.6,
+          "note": "小中学校の運営・改修、図書館・公民館・生涯学習など"
+        },
+        {
+          "label": "衛生費",
+          "amount_oku": 42.6,
+          "share_pct": 7.7,
+          "note": "ごみ処理・リサイクル・予防接種・健康増進など"
+        },
+        {
+          "label": "土木費",
+          "amount_oku": 36.5,
+          "share_pct": 6.6,
+          "note": "道路・橋りょう・公園・駅周辺整備・都市計画など"
+        },
+        {
+          "label": "公債費",
+          "amount_oku": 28.4,
+          "share_pct": 5.1,
+          "note": "市債（借金）の元金・利子の返済"
+        },
+        {
+          "label": "その他",
+          "amount_oku": 22.8,
+          "share_pct": 4.1,
+          "note": "消防費、商工費、議会費、農林水産業費、労働費等"
+        }
       ],
       "expenditure_by_nature": [
-        { "label": "扶助費", "amount_oku": 200.8, "share_pct": 36.2, "note": "生活保護・児童手当・障がい福祉など法律に基づく給付" },
-        { "label": "物件費", "amount_oku": 91.6, "share_pct": 16.5, "note": "施設の光熱水費・業務委託料・備品購入費など" },
-        { "label": "人件費", "amount_oku": 83.7, "share_pct": 15.1, "note": "職員の給与・議員報酬・退職手当など" },
-        { "label": "補助費等", "amount_oku": 58.0, "share_pct": 10.4, "note": "一部事務組合負担金・各種団体への補助金など" },
-        { "label": "繰出金", "amount_oku": 45.9, "share_pct": 8.3, "note": "国保・介護・後期高齢者医療など特別会計への支出" },
-        { "label": "公債費", "amount_oku": 28.4, "share_pct": 5.1, "note": "過去の借入（市債）の返済費" },
-        { "label": "普通建設事業費", "amount_oku": 26.7, "share_pct": 4.8, "note": "学校改修・道路整備などの施設投資（普通会計決算カード値）" },
-        { "label": "積立金", "amount_oku": 15.5, "share_pct": 2.8, "note": "将来の備えとして基金へ積み立てるお金" },
-        { "label": "その他", "amount_oku": 4.5, "share_pct": 0.8, "note": "維持補修費・貸付金など" }
+        {
+          "label": "扶助費",
+          "amount_oku": 200.8,
+          "share_pct": 36.1,
+          "note": "義務的経費：生活保護・児童手当・障がい福祉など法律に基づく給付"
+        },
+        {
+          "label": "物件費",
+          "amount_oku": 92.0,
+          "share_pct": 16.6,
+          "note": "消費的経費：施設の光熱水費・業務委託料・備品購入費など"
+        },
+        {
+          "label": "人件費",
+          "amount_oku": 83.7,
+          "share_pct": 15.1,
+          "note": "義務的経費：職員の給与・議員報酬・退職手当など（うち職員給 52.6億円）"
+        },
+        {
+          "label": "補助費等",
+          "amount_oku": 58.0,
+          "share_pct": 10.4,
+          "note": "消費的経費：一部事務組合負担金・各種団体への補助金など"
+        },
+        {
+          "label": "繰出金",
+          "amount_oku": 45.9,
+          "share_pct": 8.3,
+          "note": "その他：国保・介護・後期高齢者医療など特別会計への支出"
+        },
+        {
+          "label": "公債費",
+          "amount_oku": 28.4,
+          "share_pct": 5.1,
+          "note": "義務的経費：過去の借入（市債）の返済費"
+        },
+        {
+          "label": "普通建設事業費",
+          "amount_oku": 26.7,
+          "share_pct": 4.8,
+          "note": "投資的経費：学校改修・道路整備などの施設投資"
+        },
+        {
+          "label": "積立金",
+          "amount_oku": 15.5,
+          "share_pct": 2.8,
+          "note": "その他：将来の備えとして基金へ積み立てるお金"
+        },
+        {
+          "label": "その他",
+          "amount_oku": 4.5,
+          "share_pct": 0.8,
+          "note": "維持補修費（4.2億円・消費的経費）および貸付金（0.3億円・その他）"
+        }
       ]
     },
     "trends": [
-      { "fiscal_year": "R2", "revenue_oku": 623.4, "expenditure_oku": 613.3, "fund_balance_oku": 27.9, "debt_balance_oku": 267.1 },
-      { "fiscal_year": "R3", "revenue_oku": 536.8, "expenditure_oku": 507.4, "fund_balance_oku": 27.0, "debt_balance_oku": 260.4 },
-      { "fiscal_year": "R4", "revenue_oku": 538.4, "expenditure_oku": 510.1, "fund_balance_oku": 29.7, "debt_balance_oku": 245.6 },
-      { "fiscal_year": "R5", "revenue_oku": 549.4, "expenditure_oku": 527.9, "fund_balance_oku": 25.5, "debt_balance_oku": 236.8 },
-      { "fiscal_year": "R6", "revenue_oku": 574.2, "expenditure_oku": 555.5, "fund_balance_oku": 23.5, "debt_balance_oku": 242.6 },
-      { "fiscal_year": "R7", "revenue_oku": 572.4, "expenditure_oku": 555.4, "fund_balance_oku": 29.0, "debt_balance_oku": 231.8 }
+      {
+        "fiscal_year": "R2",
+        "revenue_oku": 623.4,
+        "expenditure_oku": 613.3,
+        "fund_balance_oku": 27.9,
+        "debt_balance_oku": 267.1
+      },
+      {
+        "fiscal_year": "R3",
+        "revenue_oku": 536.8,
+        "expenditure_oku": 507.4,
+        "fund_balance_oku": 27.0,
+        "debt_balance_oku": 260.4
+      },
+      {
+        "fiscal_year": "R4",
+        "revenue_oku": 538.4,
+        "expenditure_oku": 510.1,
+        "fund_balance_oku": 29.7,
+        "debt_balance_oku": 245.6
+      },
+      {
+        "fiscal_year": "R5",
+        "revenue_oku": 549.4,
+        "expenditure_oku": 527.9,
+        "fund_balance_oku": 25.5,
+        "debt_balance_oku": 236.8
+      },
+      {
+        "fiscal_year": "R6",
+        "revenue_oku": 574.2,
+        "expenditure_oku": 555.5,
+        "fund_balance_oku": 23.5,
+        "debt_balance_oku": 242.6
+      },
+      {
+        "fiscal_year": "R7",
+        "revenue_oku": 572.4,
+        "expenditure_oku": 555.4,
+        "fund_balance_oku": 29.0,
+        "debt_balance_oku": 231.8
+      }
     ],
     "indicators": [
       {
@@ -255,7 +451,8 @@
       "inflow_oku": 0.05,
       "source_url": "https://www.city.asaka.lg.jp/soshiki/7/gnsuwske.html"
     },
-    "comparison_note": "令和7年度指標は「広報あさか 2026年10月号（令和7年度決算概要）」の値、埼玉県市平均は「朝霞市の財政（令和7年度版）」掲載の令和6年度県内市平均値です。性質別歳出は令和7年度決算カード（普通会計：554億9,794万3千円）に基づきます。基金残高の推移グラフは代表的な「財政調整基金」の値です。"
+    "comparison_note": "令和7年度指標は「広報あさか 2026年10月号（令和7年度決算概要）」の値、埼玉県市平均は「朝霞市の財政（令和7年度版）」掲載の令和6年度県内市平均値です。歳入・歳出の目的別・性質別内訳および詳細ドリルダウンデータはすべて「令和7年度朝霞市一般会計決算資料」（一般会計：歳入572億3,870万9,244円／歳出555億4,478万8,066円）に統一しています。基金残高の推移グラフは代表的な「財政調整基金」の値です。",
+    "has_fiscal_detail": true
   },
   "recent_topics": [
     {

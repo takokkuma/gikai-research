@@ -7,19 +7,27 @@ import {
   CalendarClock,
   ExternalLink,
   Landmark,
+  Layers,
   Users,
   Wallet,
 } from 'lucide-react';
-import { useCityOverview } from '../hooks/useMunicipalityData';
+import { useCityFiscalDetail, useCityOverview } from '../hooks/useMunicipalityData';
 import { CATEGORY_MAP, CHART_PALETTE } from '../constants/taxonomy';
 import { PopulationChart } from '../components/PopulationChart';
 import { BreakdownBarChart, FiscalTrendCharts } from '../components/FiscalCharts';
 import { FiscalIndicatorCard } from '../components/FiscalIndicatorCard';
+import {
+  FiscalDrilldownDrawer,
+  type DrilldownInitialState,
+} from '../components/FiscalDrilldownDrawer';
 
 export function OverviewPage() {
   const { slug } = useParams<{ slug: string }>();
   const { data, loading, error } = useCityOverview(slug);
   const [breakdownTab, setBreakdownTab] = useState<'purpose' | 'nature'>('purpose');
+  const [drilldown, setDrilldown] = useState<DrilldownInitialState | null>(null);
+  const hasFiscalDetail = Boolean(data?.finance.has_fiscal_detail);
+  const fiscalDetailState = useCityFiscalDetail(slug, hasFiscalDetail && Boolean(drilldown));
 
   if (loading) {
     return (
@@ -378,19 +386,39 @@ export function OverviewPage() {
         {/* Revenue & Expenditure Breakdown */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div className="paper-card p-5 space-y-4">
-            <div>
-              <h3 className="text-base font-bold text-[var(--color-ink)] m-0">
-                歳入（お金の入り）の内訳
-              </h3>
-              <p className="text-xs text-[var(--color-ink-muted)] m-0 mt-0.5">
-                {finance.settlement_year}一般会計決算
-              </p>
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <h3 className="text-base font-bold text-[var(--color-ink)] m-0">
+                  歳入（お金の入り）の内訳
+                </h3>
+                <p className="text-xs text-[var(--color-ink-muted)] m-0 mt-0.5">
+                  {finance.settlement_year}一般会計決算
+                </p>
+              </div>
+              {hasFiscalDetail ? (
+                <button
+                  type="button"
+                  onClick={() => setDrilldown({ tab: 'revenue', revenueGroup: '市税' })}
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[var(--color-ai-light)] hover:bg-[var(--color-ai)] text-[var(--color-ai)] hover:text-white text-xs font-semibold cursor-pointer transition-colors shrink-0"
+                >
+                  <Layers className="w-3.5 h-3.5" aria-hidden="true" />
+                  詳細内訳を見る
+                </button>
+              ) : null}
             </div>
-            <BreakdownBarChart items={finance.general_account.revenue_breakdown} />
+            <BreakdownBarChart
+              items={finance.general_account.revenue_breakdown}
+              onSelectItem={
+                hasFiscalDetail
+                  ? (label) => setDrilldown({ tab: 'revenue', revenueGroup: label })
+                  : undefined
+              }
+              hintText="棒グラフまたは下の各項目をクリックすると、款・科目・市債内訳・基金残高まで深掘りできます。"
+            />
           </div>
 
           <div className="paper-card p-5 space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-start justify-between gap-2">
               <div>
                 <h3 className="text-base font-bold text-[var(--color-ink)] m-0">
                   歳出（お金の使いみち）の内訳
@@ -399,33 +427,51 @@ export function OverviewPage() {
                   {finance.settlement_year}一般会計決算
                 </p>
               </div>
-              <div
-                className="inline-flex rounded-lg border border-[var(--color-line-strong)] bg-[var(--color-paper)] p-0.5 text-xs"
-                role="group"
-                aria-label="歳出の分類切替"
-              >
-                <button
-                  type="button"
-                  onClick={() => setBreakdownTab('purpose')}
-                  className={`px-2.5 py-1 rounded-md font-medium cursor-pointer transition-colors ${
-                    breakdownTab === 'purpose'
-                      ? 'bg-[var(--color-ai)] text-white'
-                      : 'text-[var(--color-ink-secondary)] hover:bg-[var(--color-paper-muted)]'
-                  }`}
+              <div className="flex flex-wrap items-center gap-2">
+                <div
+                  className="inline-flex rounded-lg border border-[var(--color-line-strong)] bg-[var(--color-paper)] p-0.5 text-xs"
+                  role="group"
+                  aria-label="歳出の分類切替"
                 >
-                  目的別
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setBreakdownTab('nature')}
-                  className={`px-2.5 py-1 rounded-md font-medium cursor-pointer transition-colors ${
-                    breakdownTab === 'nature'
-                      ? 'bg-[var(--color-ai)] text-white'
-                      : 'text-[var(--color-ink-secondary)] hover:bg-[var(--color-paper-muted)]'
-                  }`}
-                >
-                  性質別
-                </button>
+                  <button
+                    type="button"
+                    onClick={() => setBreakdownTab('purpose')}
+                    className={`px-2.5 py-1 rounded-md font-medium cursor-pointer transition-colors ${
+                      breakdownTab === 'purpose'
+                        ? 'bg-[var(--color-ai)] text-white'
+                        : 'text-[var(--color-ink-secondary)] hover:bg-[var(--color-paper-muted)]'
+                    }`}
+                  >
+                    目的別
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setBreakdownTab('nature')}
+                    className={`px-2.5 py-1 rounded-md font-medium cursor-pointer transition-colors ${
+                      breakdownTab === 'nature'
+                        ? 'bg-[var(--color-ai)] text-white'
+                        : 'text-[var(--color-ink-secondary)] hover:bg-[var(--color-paper-muted)]'
+                    }`}
+                  >
+                    性質別
+                  </button>
+                </div>
+                {hasFiscalDetail ? (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setDrilldown(
+                        breakdownTab === 'purpose'
+                          ? { tab: 'purpose', purposeGroup: '民生費' }
+                          : { tab: 'nature', natureLabel: '扶助費' },
+                      )
+                    }
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[var(--color-ai-light)] hover:bg-[var(--color-ai)] text-[var(--color-ai)] hover:text-white text-xs font-semibold cursor-pointer transition-colors shrink-0"
+                  >
+                    <Layers className="w-3.5 h-3.5" aria-hidden="true" />
+                    詳細内訳
+                  </button>
+                ) : null}
               </div>
             </div>
             <BreakdownBarChart
@@ -434,7 +480,36 @@ export function OverviewPage() {
                   ? finance.general_account.expenditure_by_purpose
                   : finance.general_account.expenditure_by_nature
               }
+              onSelectItem={
+                hasFiscalDetail
+                  ? (label) =>
+                      setDrilldown(
+                        breakdownTab === 'purpose'
+                          ? { tab: 'purpose', purposeGroup: label }
+                          : { tab: 'nature', natureLabel: label },
+                      )
+                  : undefined
+              }
+              hintText={
+                breakdownTab === 'purpose'
+                  ? '各項目をクリックすると「款→項→目→事業名」の4階層・主要施策の成果・委託料明細まで深掘りできます。'
+                  : '各項目をクリックすると「義務的・消費的・投資的」区分と「節別×款別」内訳・委託料明細まで確認できます。'
+              }
             />
+            {hasFiscalDetail ? (
+              <div className="pt-2 border-t border-[var(--color-line)] flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="text-[var(--color-ink-muted)]">
+                  主要施策の成果・委託先業者まで横断検索できます
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setDrilldown({ tab: 'outsourcing', outsourcingKan: 'all' })}
+                  className="font-semibold text-[var(--color-ai)] hover:underline cursor-pointer"
+                >
+                  委託料明細を見る →
+                </button>
+              </div>
+            ) : null}
           </div>
         </div>
 
@@ -606,6 +681,16 @@ export function OverviewPage() {
           ))}
         </ul>
       </section>
+
+      {hasFiscalDetail ? (
+        <FiscalDrilldownDrawer
+          detail={fiscalDetailState.data}
+          loading={fiscalDetailState.loading}
+          error={fiscalDetailState.error}
+          initial={drilldown}
+          onClose={() => setDrilldown(null)}
+        />
+      ) : null}
     </div>
   );
 }
