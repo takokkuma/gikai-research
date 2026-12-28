@@ -1,6 +1,9 @@
+import { useEffect, useRef, useState } from 'react';
 import { RotateCcw, Search, X } from 'lucide-react';
 import { CATEGORIES, STANCES } from '../constants/taxonomy';
 import type { CategoryKey, MeetingType, SessionMeta, StanceKey } from '../types/municipality';
+
+const QUERY_SYNC_DEBOUNCE_MS = 150;
 
 interface FilterBarProps {
   query: string;
@@ -41,8 +44,74 @@ export function FilterBar({
   filteredCount,
   onReset,
 }: FilterBarProps) {
+  // Keep input state local so <input> updates synchronously on every keystroke.
+  // Binding value directly to useSearchParams causes async startTransition updates
+  // under HashRouter, which breaks Japanese IME composition (romaji and flick input).
+  const [inputValue, setInputValue] = useState(query);
+  const isComposingRef = useRef(false);
+  const debounceTimerRef = useRef<number | null>(null);
+  const lastSentQueryRef = useRef(query);
+  const onQueryChangeRef = useRef(onQueryChange);
+
+  useEffect(() => {
+    onQueryChangeRef.current = onQueryChange;
+  }, [onQueryChange]);
+
+  const cancelDebounce = () => {
+    if (debounceTimerRef.current !== null) {
+      window.clearTimeout(debounceTimerRef.current);
+      debounceTimerRef.current = null;
+    }
+  };
+
+  const commitQuery = (next: string) => {
+    cancelDebounce();
+    if (next === lastSentQueryRef.current) return;
+    lastSentQueryRef.current = next;
+    onQueryChangeRef.current(next);
+  };
+
+  const scheduleQuery = (next: string) => {
+    cancelDebounce();
+    if (next === '') {
+      commitQuery('');
+      return;
+    }
+    if (next === lastSentQueryRef.current) return;
+    debounceTimerRef.current = window.setTimeout(() => {
+      debounceTimerRef.current = null;
+      lastSentQueryRef.current = next;
+      onQueryChangeRef.current(next);
+    }, QUERY_SYNC_DEBOUNCE_MS);
+  };
+
+  useEffect(() => {
+    if (query === lastSentQueryRef.current) return;
+    cancelDebounce();
+    lastSentQueryRef.current = query;
+    if (!isComposingRef.current) {
+      setInputValue(query);
+    }
+  }, [query]);
+
+  useEffect(() => cancelDebounce, []);
+
+  const handleClear = () => {
+    isComposingRef.current = false;
+    setInputValue('');
+    commitQuery('');
+  };
+
+  const handleReset = () => {
+    cancelDebounce();
+    isComposingRef.current = false;
+    lastSentQueryRef.current = '';
+    setInputValue('');
+    onReset();
+  };
+
   const hasFilters = Boolean(
-    query.trim() || selectedCategory || selectedSession || selectedMeetingType || selectedStance,
+    inputValue.trim() || query.trim() || selectedCategory || selectedSession || selectedMeetingType || selectedStance,
   );
 
   return (
@@ -64,15 +133,43 @@ export function FilterBar({
             type="text"
             role="searchbox"
             inputMode="search"
-            value={query}
-            onChange={(e) => onQueryChange(e.target.value)}
+            value={inputValue}
+            onChange={(e) => {
+              const next = e.target.value;
+              setInputValue(next);
+              if (isComposingRef.current || (e.nativeEvent as InputEvent).isComposing) {
+                cancelDebounce();
+                return;
+              }
+              scheduleQuery(next);
+            }}
+            onCompositionStart={() => {
+              isComposingRef.current = true;
+              cancelDebounce();
+            }}
+            onCompositionEnd={(e) => {
+              isComposingRef.current = false;
+              const next = e.currentTarget.value;
+              setInputValue(next);
+              commitQuery(next);
+            }}
+            onKeyDown={(e) => {
+              if (
+                e.key === 'Enter' &&
+                !isComposingRef.current &&
+                !e.nativeEvent.isComposing &&
+                e.nativeEvent.keyCode !== 229
+              ) {
+                commitQuery(e.currentTarget.value);
+              }
+            }}
             placeholder="キーワードで検索（例：自治会、町内会、教職員、給食、防災、デマンド交通）"
             className="w-full pl-10 pr-9 py-2.5 rounded-lg border border-[var(--color-line-strong)] bg-[var(--color-paper)] text-sm text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] focus:bg-white focus:border-[var(--color-ai)] focus:outline-none transition-colors"
           />
-          {query && (
+          {inputValue && (
             <button
               type="button"
-              onClick={() => onQueryChange('')}
+              onClick={handleClear}
               aria-label="検索キーワードをクリア"
               className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[var(--color-ink-muted)] hover:text-[var(--color-ink)] cursor-pointer"
             >
@@ -84,7 +181,7 @@ export function FilterBar({
           <button
             type="button"
             id="filter-reset-btn"
-            onClick={onReset}
+            onClick={handleReset}
             className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-[var(--color-line-strong)] bg-white hover:bg-[var(--color-paper-muted)] text-sm font-medium text-[var(--color-ink-secondary)] whitespace-nowrap cursor-pointer transition-colors"
           >
             <RotateCcw className="w-4 h-4" aria-hidden="true" />

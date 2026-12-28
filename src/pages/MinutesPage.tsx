@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useCallback, useMemo } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, SearchX } from 'lucide-react';
 import { useCityMinutes } from '../hooks/useMunicipalityData';
@@ -38,15 +38,23 @@ export function MinutesPage() {
   const sortBy = searchParams.get('sort') === 'date_asc' ? 'date_asc' : 'date_desc';
   const activeItemId = searchParams.get('item') ?? '';
 
-  const updateParam = (key: string, value: string) => {
-    const next = new URLSearchParams(searchParams);
-    if (value) {
-      next.set(key, value);
-    } else {
-      next.delete(key);
-    }
-    setSearchParams(next, { replace: true });
-  };
+  const updateParam = useCallback(
+    (key: string, value: string) => {
+      setSearchParams(
+        (prev) => {
+          const next = new URLSearchParams(prev);
+          if (value) {
+            next.set(key, value);
+          } else {
+            next.delete(key);
+          }
+          return next;
+        },
+        { replace: true },
+      );
+    },
+    [setSearchParams],
+  );
 
   const resetFilters = () => {
     setSearchParams({}, { replace: true });
