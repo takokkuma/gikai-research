@@ -55,13 +55,9 @@ export function MinuteCard({ item, onOpen, onTagClick }: MinuteCardProps) {
         <span>{item.meeting_name}</span>
       </div>
 
-      <ul className="space-y-1.5 text-sm text-[var(--color-ink-secondary)] pl-0 list-none m-0 border-l-2 border-[var(--color-line-strong)] pl-3">
-        {item.summary_3lines.map((line, idx) => (
-          <li key={idx} className="leading-relaxed">
-            {line}
-          </li>
-        ))}
-      </ul>
+      <p className="text-sm text-[var(--color-ink-secondary)] leading-relaxed m-0 border-l-2 border-[var(--color-line-strong)] pl-3">
+        {item.plain_explanation}
+      </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs text-[var(--color-ink-secondary)] bg-[var(--color-paper)] rounded-lg px-3 py-2">
         <span className="inline-flex items-center gap-1.5 min-w-0 truncate">
