@@ -557,7 +557,9 @@ export function FiscalDrilldownDrawer({
                 歳入 {formatYen(detail.totals.revenue_r7_yen)} ／ 歳出{' '}
                 {formatYen(detail.totals.expenditure_r7_yen)} ／ 事業{' '}
                 {detail.totals.project_count}件・成果 {detail.totals.achievement_count}件・委託料{' '}
-                {detail.totals.outsourcing_count}件（{formatYen(detail.totals.outsourcing_total_yen)}）
+                {detail.totals.outsourcing_count > 0
+                  ? `${detail.totals.outsourcing_count}件（${formatYen(detail.totals.outsourcing_total_yen)}）`
+                  : '全件明細未公開'}
               </p>
             ) : null}
           </div>
@@ -581,7 +583,11 @@ export function FiscalDrilldownDrawer({
               { id: 'revenue', label: '歳入の内訳（款→科目）', icon: Wallet },
               { id: 'purpose', label: '歳出 目的別（4階層・成果）', icon: FolderOpen },
               { id: 'nature', label: '歳出 性質別・節別×款別', icon: Layers },
-              { id: 'outsourcing', label: `委託料内訳${detail ? `（${detail.totals.outsourcing_count}件）` : ''}`, icon: FileSpreadsheet },
+              {
+                id: 'outsourcing',
+                label: `委託料内訳${detail ? (detail.totals.outsourcing_count > 0 ? `（${detail.totals.outsourcing_count}件）` : '（未公開）') : ''}`,
+                icon: FileSpreadsheet,
+              },
             ] as const
           ).map(({ id, label, icon: Icon }) => (
             <button
@@ -1150,9 +1156,10 @@ export function FiscalDrilldownDrawer({
                           </h3>
                           <p className="text-xs text-[var(--color-ink-muted)] m-0 mt-0.5">
                             {activeMoku.projects.length}事業 ／ 主要施策の成果{' '}
-                            {activeMoku.achievement_refs.length}件 ／ 委託料{' '}
-                            {activeMoku.outsourcing_count}件（
-                            {formatYen(activeMoku.outsourcing_total_yen)}）
+                            {activeMoku.achievement_refs.length}件
+                            {detail.totals.outsourcing_count > 0
+                              ? ` ／ 委託料 ${activeMoku.outsourcing_count}件（${formatYen(activeMoku.outsourcing_total_yen)}）`
+                              : ''}
                           </p>
                         </div>
                         <div className="flex items-center gap-3 sm:flex-col sm:items-end sm:gap-1 shrink-0">
@@ -1334,7 +1341,9 @@ export function FiscalDrilldownDrawer({
                       onClick={() => setShowAllSetsu((v) => !v)}
                       className="text-[11px] text-[var(--color-ai)] hover:underline cursor-pointer"
                     >
-                      {showAllSetsu ? '関連節のみ' : '全25節を表示'}
+                      {showAllSetsu
+                        ? '関連節のみ'
+                        : `全${detail?.expenditure_nature.setsu_breakdown.length ?? 0}節を表示`}
                     </button>
                   </div>
                   <div className="space-y-1 max-h-96 overflow-y-auto thin-scroll pr-1">
@@ -1447,17 +1456,23 @@ export function FiscalDrilldownDrawer({
 
                         {s.code === 12 ? (
                           <div className="pt-2 border-t border-[var(--color-line)] flex justify-end">
-                            <button
-                              type="button"
-                              onClick={() => {
-                                setItakuKan('all');
-                                setItakuQuery('');
-                                setTab('outsourcing');
-                              }}
-                              className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-[var(--color-ai)] hover:bg-[var(--color-ai-hover)] px-3 py-1.5 rounded-lg cursor-pointer transition-colors"
-                            >
-                              全{detail.totals.outsourcing_count}件の委託料明細・業者名を検索する →
-                            </button>
+                            {detail.totals.outsourcing_count > 0 ? (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setItakuKan('all');
+                                  setItakuQuery('');
+                                  setTab('outsourcing');
+                                }}
+                                className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-[var(--color-ai)] hover:bg-[var(--color-ai-hover)] px-3 py-1.5 rounded-lg cursor-pointer transition-colors"
+                              >
+                                全{detail.totals.outsourcing_count}件の委託料明細・業者名を検索する →
+                              </button>
+                            ) : (
+                              <span className="text-[11px] text-[var(--color-ink-muted)]">
+                                ※ 委託先業者別の全件明細PDFは公式資料上未公開のため、款別決算額のみ収録しています。
+                              </span>
+                            )}
                           </div>
                         ) : null}
                       </>
@@ -1505,6 +1520,34 @@ export function FiscalDrilldownDrawer({
             </div>
           ) : (
             /* ================= OUTSOURCING TAB ================= */
+            detail.outsourcing.length === 0 ? (
+              <div className="paper-card p-6 space-y-3 text-sm text-[var(--color-ink-secondary)]">
+                <h3 className="text-base font-bold text-[var(--color-ink)] m-0">
+                  委託料の委託先別・全件明細は未公開です
+                </h3>
+                <p className="m-0 leading-relaxed">
+                  {detail.meta.city_name}が公開している{detail.meta.fiscal_year}の決算資料には、
+                  <strong>款別・節別（節12 委託料）の決算額</strong>および各事業の決算額は記載されていますが、
+                  委託先業者名入りの全件契約明細PDFは確認できていません。
+                </p>
+                <p className="m-0 text-xs text-[var(--color-ink-muted)] leading-relaxed">
+                  各分野（款）ごとの委託料（節12）合計額は「歳出 性質別・節別×款別」タブで確認できます。今後、公式資料で全件明細が公開された場合に追記予定です。
+                </p>
+                <div className="pt-1">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setShowAllSetsu(true);
+                      setSelectedSetsuCode(12);
+                      setTab('nature');
+                    }}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-[var(--color-ai)] hover:bg-[var(--color-ai-hover)] px-3.5 py-2 rounded-lg cursor-pointer transition-colors"
+                  >
+                    節12 委託料の款別決算額を見る →
+                  </button>
+                </div>
+              </div>
+            ) : (
             <div className="space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-2.5">
                 <div className="relative md:col-span-6">
@@ -1618,6 +1661,7 @@ export function FiscalDrilldownDrawer({
                 ) : null}
               </div>
             </div>
+            )
           )}
         </div>
 

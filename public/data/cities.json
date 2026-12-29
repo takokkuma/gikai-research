@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "cities": [
     {
       "slug": "asaka",
@@ -16,6 +16,21 @@
       "last_updated": "2026-12-28",
       "official_hp_url": "https://www.city.asaka.lg.jp/",
       "official_minutes_url": "https://ssp.kaigiroku.net/tenant/asaka/SpTop.html"
+    },
+    {
+      "slug": "kawagoe",
+      "prefecture": "埼玉県",
+      "name": "川越市",
+      "kana": "かわごえし",
+      "tagline": "人口約35.3万人の県内初の中核市。「小江戸」の観光振興と住民生活の両立、学校給食費無償化・子育て支援、公共施設更新と97.9%と高い経常収支比率の改善が議論の焦点です。",
+      "population": 353163,
+      "aging_rate": 27.2,
+      "fiscal_year_label": "令和7年度決算／令和8年度当初予算",
+      "minutes_period": "令和7年3月〜令和8年9月（7定例会・2臨時会）",
+      "minutes_count": 301,
+      "last_updated": "2026-12-29",
+      "official_hp_url": "https://www.city.kawagoe.saitama.jp/",
+      "official_minutes_url": "https://www.city.kawagoe.saitama.dbsr.jp/"
     }
   ]
 }
